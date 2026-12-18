@@ -1,17 +1,21 @@
 # Home
 
-Home is the modular desktop host for PrismoWerks products. It provides the main window, navigation, module setup, and a small cross-product summary with clear source and refresh status. Each product keeps ownership of its own records and account connections.
+Home brings PrismoWerks apps into one desktop window. It gives you a simple starting page, lets you open the parts you use, and shows where each piece of information came from and when it last updated.
 
-## Status
+**Status:** Repository setup. There is no public beta download yet. The working local app has not been moved into this repository.
 
-Repository setup is in progress. The current installed application and development workspace have not been migrated here yet. This repository is not a downloadable beta.
+## Download and install
 
-## Boundaries
+Check [Releases](https://github.com/PrismoWerks/Home/releases) for downloads. When the first beta is ready, this section will identify the supported systems and give step-by-step installation instructions. No release is available today; the GitHub source button is not an installer.
 
-- [Together](https://github.com/PrismoWerks/Together) owns deliberately shared family planning.
-- [Kuche](https://github.com/PrismoWerks/Kuche) owns meals, recipes, pantry, and groceries.
-- Home hosts connected views through explicit, revocable account permissions.
+## What belongs here
 
-Public beta source will be added after a review of code, assets, tests, and Git history for private data. No live databases, credentials, backups, or personal archives belong in this repository.
+Home owns the desktop window, navigation, module setup, and the small summaries shown on its starting page. [Together](https://github.com/PrismoWerks/Together) owns shared family plans. [Kuche](https://github.com/PrismoWerks/Kuche) owns meal planning and groceries. Home connects to them only with the account permissions you choose.
 
-License and contribution terms are still being decided.
+## How-to guides
+
+Installation, first-run setup, connecting a module, backup and restore, and troubleshooting guides will be linked here alongside the first beta. Each guide will state what works in that release.
+
+## Help and development
+
+Use [Issues](https://github.com/PrismoWerks/Home/issues) for bugs and questions. Source migration is in progress; developer setup instructions will be added with the source. Live databases, credentials, backups, and personal archives do not belong in this repository. License and contribution terms are still being decided.
