@@ -19,3 +19,10 @@ Installation, first-run setup, connecting a module, backup and restore, and trou
 ## Help and development
 
 Use [Issues](https://github.com/PrismoWerks/Home/issues) for bugs and questions. Source migration is in progress; developer setup instructions will be added with the source. Live databases, credentials, backups, and personal archives do not belong in this repository. License and contribution terms are still being decided.
+
+
+## Demo screenshot
+
+This is an illustrative Home concept using the fictional Pepperwick family. It is not a capture of the current installed app. No real calendar, account, or family information was used.
+
+<img width="1265" height="920" alt="Fictional Pepperwick family Home dashboard concept" src="https://github.com/user-attachments/assets/7ed1a2cf-9094-458c-8094-9651162a8a7d" />
