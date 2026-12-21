@@ -4,6 +4,12 @@ Home brings PrismoWerks apps into one desktop window. It gives you a simple star
 
 **Status:** Private development preview. Home is being developed as a desktop command station for the PrismoWerks product family. This public repository is the project landing page. There is no public beta installer yet.
 
+## Preview
+
+Home command-station concept using the fictional Pepperwick family.
+
+![Home interface concept](docs/screenshots/overview.png)
+
 ## Download and install
 
 Check [Releases](https://github.com/PrismoWerks/Home/releases) for downloads. When the first beta is ready, this section will identify the supported systems and give step-by-step installation instructions. No release is available today; the GitHub source button is not an installer.
@@ -19,13 +25,6 @@ Installation, first-run setup, connecting a module, backup and restore, and trou
 ## Help and development
 
 Use [Issues](https://github.com/PrismoWerks/Home/issues) for bugs and questions. Source migration is in progress; developer setup instructions will be added with the source. Live databases, credentials, backups, and personal archives do not belong in this repository. License and contribution terms are still being decided.
-
-
-## Demo screenshot
-
-This is an illustrative Home concept using the fictional Pepperwick family. It is not a capture of the current installed app. No real calendar, account, or family information was used.
-
-<img width="1265" height="920" alt="Fictional Pepperwick family Home dashboard concept" src="https://github.com/user-attachments/assets/7ed1a2cf-9094-458c-8094-9651162a8a7d" />
 
 ## More from PrismoWerks
 
