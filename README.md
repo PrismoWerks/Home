@@ -10,6 +10,16 @@ Home command-station concept using the fictional Pepperwick family.
 
 ![Home interface concept](docs/screenshots/overview.png)
 
+### More screenshots
+
+Select an image to view it at full size.
+
+| Review a fictional shared request | Inspect fictional source connections |
+| --- | --- |
+| [![Review a fictional shared request](docs/screenshots/review-request.png)](docs/screenshots/review-request.png) | [![Inspect fictional source connections](docs/screenshots/source-connections.png)](docs/screenshots/source-connections.png) |
+| **Search across the product family** | **Narrow-screen dashboard concept** |
+| [![Search across the product family](docs/screenshots/command-search.png)](docs/screenshots/command-search.png) | <a href="docs/screenshots/narrow-layout.png"><img src="docs/screenshots/narrow-layout.png" alt="Narrow-screen dashboard concept" width="190"></a> |
+
 ## Download and install
 
 Check [Releases](https://github.com/PrismoWerks/Home/releases) for downloads. When the first beta is ready, this section will identify the supported systems and give step-by-step installation instructions. No release is available today; the GitHub source button is not an installer.
