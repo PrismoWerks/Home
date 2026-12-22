@@ -1,10 +1,18 @@
-# Home
+# Prismo Home
 
 Home brings PrismoWerks apps into one desktop window. It gives you a simple starting page, lets you open the parts you use, and shows where each piece of information came from and when it last updated.
 
 **Status:** Private development preview. Home is being developed as a desktop command station for the PrismoWerks product family. This public repository is the project landing page. There is no public beta installer yet.
 
 ## Preview
+
+[Explore the product website](https://prismowerks.github.io/Home/) · [Interactive fictional demo](https://prismowerks.github.io/Home/demo/index.html)
+
+![Prismo Home dashboard — illustrative ecosystem preview](docs/screenshots/home.png)
+
+*The ecosystem preview uses invented data and is not an installable release.*
+
+### Home interface tour
 
 Home command-station concept using the fictional Pepperwick family.
 
@@ -24,9 +32,29 @@ Select an image to view it at full size.
 
 Check [Releases](https://github.com/PrismoWerks/Home/releases) for downloads. When the first beta is ready, this section will identify the supported systems and give step-by-step installation instructions. No release is available today; the GitHub source button is not an installer.
 
-## What belongs here
+## The PrismoWerks family
 
-Home owns the desktop window, navigation, module setup, and the small summaries shown on its starting page. [Together](https://github.com/PrismoWerks/Together) owns shared family plans. [Kuche](https://github.com/PrismoWerks/Kuche) owns meal planning and groceries. [PrismoCade](https://github.com/PrismoWerks/Prismocade) is the retro arcade and entertainment module, with a Home bridge in development. Home connects to other modules with the account permissions you choose.
+Home owns desktop navigation, module setup and daily summaries. Each product has its own responsibility; connections depend on account permissions and compatible versions.
+
+| Product | Purpose | Explore |
+| --- | --- | --- |
+| Home | Daily starting point and module navigation | [Website](https://prismowerks.github.io/Home/home.html) |
+| Together | Shared family plans, schedules and communication | [Repository](https://github.com/PrismoWerks/Together) · [Preview](https://prismowerks.github.io/Home/together.html) |
+| Küche | Recipes, meal planning and groceries | [Repository](https://github.com/PrismoWerks/Kuche) · [Preview](https://prismowerks.github.io/Home/kuche.html) |
+| Prismo Kids | Parent-managed illustrated treehouse, creative play and STEM learning | [Repository](https://github.com/PrismoWerks/Kids) · [Preview](https://prismowerks.github.io/Home/kids.html) |
+| Prismocade | Retro arcade, games and entertainment | [Repository](https://github.com/PrismoWerks/Prismocade) · [Preview](https://prismowerks.github.io/Home/prismocade.html) |
+
+### Ecosystem previews
+
+These fictional illustrative previews supplement the interface tour above, rather than replacing it.
+
+| Together | Küche |
+| --- | --- |
+| [![Together fictional calendar](docs/screenshots/together.png)](https://prismowerks.github.io/Home/together.html) | [![Küche fictional meal plan](docs/screenshots/kuche.png)](https://prismowerks.github.io/Home/kuche.html) |
+| **Prismo Kids** | **Prismocade** |
+| [![Kids illustrated treehouse with sample stations](docs/screenshots/kids.png)](https://github.com/PrismoWerks/Kids) | [![Prismocade illustrative lounge](docs/screenshots/prismocade.png)](https://prismowerks.github.io/Home/prismocade.html) |
+
+Prismo Kids is a distinct child-facing experience being developed through Together, with paired profiles and parent-managed room and catalog permissions. See the [Kids repository](https://github.com/PrismoWerks/Kids) for isolated Inventor City prototype screenshots and development status. [Preview documentation](docs/README.md) explains how to reproduce the five product website captures.
 
 ## How-to guides
 
@@ -38,4 +66,4 @@ Use [Issues](https://github.com/PrismoWerks/Home/issues) for bugs and questions.
 
 ## More from PrismoWerks
 
-Explore [Home, Together, Kuche and PrismoCade](https://github.com/PrismoWerks) in the PrismoWerks product family.
+Explore [Home, Together, Küche, Prismo Kids and Prismocade](https://prismowerks.github.io/Home/) in the PrismoWerks product family.
