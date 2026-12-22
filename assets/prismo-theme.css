@@ -1,0 +1,15 @@
+/* Shared Prismo brand tokens. The beam art is the original generic vector asset. */
+:root {
+  color-scheme: dark;
+  --prismo-bg: #080b0d;
+  --prismo-panel: #171a1deF;
+  --prismo-line: #3d4449;
+  --prismo-text: #f3f0ec;
+  --prismo-muted: #bbbfc2;
+  --prismo-red: #cb7b91;
+  --prismo-gold: #d9b657;
+  --prismo-green: #8bc499;
+  --prismo-blue: #85b9d8;
+  --prismo-spectrum: linear-gradient(90deg,var(--prismo-red) 0 25%,var(--prismo-gold) 25% 50%,var(--prismo-green) 50% 75%,var(--prismo-blue) 75%);
+  --prismo-wallpaper: linear-gradient(180deg,#080b0db0,#080b0d72 55%,#080b0da0),url("prism-beams.svg");
+}
