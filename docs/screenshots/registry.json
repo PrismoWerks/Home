@@ -2,6 +2,28 @@
   "schema": 1,
   "entries": [
     {
+      "product": "home",
+      "product_name": "Prismo Home",
+      "version": "e5e0377",
+      "source_commit": "e5e0377a3ec0785337641a7bec0fbef690fc8843",
+      "source_commit_time": "2026-12-22T15:12:54-06:00",
+      "view": "desktop-today",
+      "path": "screenshots/verified/home/desktop-today-fbe574d1557d47c6.png",
+      "platform": "linux-native",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-23T03:49:48.778751+00:00",
+      "sha256": "fbe574d1557d47c6a0c812c96e981a4a7e60d5644690d6f3b12d84cff462a598",
+      "pixel_sha256": "1b096593fe415f51d49d23ad5a3e324839472825b820f02a1eb5a89180260ed5",
+      "fixture_version": "fictional-v2-home-offline",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 3
+    },
+    {
       "product": "kids",
       "product_name": "Prismo Kids",
       "version": "4f01086",
@@ -96,20 +118,20 @@
       "source_commit": "7d6540ccc7697988d06a8757b064e92ea28c54e6",
       "source_commit_time": "2026-12-20T16:48:32-06:00",
       "view": "meal-planner",
-      "path": "screenshots/verified/kuche/meal-planner-5a662c1aeb78ca89.png",
+      "path": "screenshots/verified/kuche/meal-planner-8653ce9108868f78.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:23.761977+00:00",
-      "sha256": "5a662c1aeb78ca897dcfd0c1abfcdb2b3e7d0d50af5753ab2c60fa26227e4b23",
-      "pixel_sha256": "de67fa958a68cd27869aa188c9e6d21cc78ee8f5970bdeb3838ae09c5a82cb04",
+      "captured_at": "2026-12-23T03:50:08.031145+00:00",
+      "sha256": "8653ce9108868f7853f1d0a13da7fdfcaabe1f619e8d8a164fb67cfda31fc164",
+      "pixel_sha256": "d8c82ccd20321d3434f629212b94f2d00147d9b8146eb2fd31e0f22cc6eb33fd",
       "fixture_version": "fictional-v1",
       "validation": "passed",
       "availability": "implemented",
       "privacy_review": "approved",
-      "sequence": 1
+      "sequence": 2
     },
     {
       "product": "prismocade",
@@ -118,15 +140,15 @@
       "source_commit": "4ad7c0b3573023d8895a62d466647b140f0c68d0",
       "source_commit_time": "2026-12-22T15:12:09-06:00",
       "view": "arcade-floor",
-      "path": "screenshots/verified/prismocade/arcade-floor-18dc0cfc291193f5.png",
+      "path": "screenshots/verified/prismocade/arcade-floor-3e529a3ba2ff5fe1.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:29.620230+00:00",
-      "sha256": "18dc0cfc291193f53f2fe3c938a0c3988f2787d2160121d4a267a0f5befc4f6c",
-      "pixel_sha256": "ee8d3fc562277f542a4340c9ec0006f935043bd9ac01b001fd41760fc6379b5b",
+      "captured_at": "2026-12-23T02:29:18.232266+00:00",
+      "sha256": "3e529a3ba2ff5fe15e2ba1a819b3afaca31a2d95a58b2bdd7cff93ac6737c102",
+      "pixel_sha256": "4f5b8aacf4b3935d7e149dc4129b41b357c2624c530fa8fa855a708f300b26f5",
       "fixture_version": "fictional-v1",
       "validation": "passed",
       "availability": "implemented",
@@ -140,15 +162,15 @@
       "source_commit": "dc25a8ebb7121cbc67e7cb9384479024943fab16",
       "source_commit_time": "2026-12-21T01:47:04-06:00",
       "view": "calendar",
-      "path": "screenshots/verified/together/calendar-5d00c41858f91b19.png",
+      "path": "screenshots/verified/together/calendar-c77a48cd61713541.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:31.199950+00:00",
-      "sha256": "5d00c41858f91b197dad0498987017a5853d6068fe07c3e225b7f1045d0e9acf",
-      "pixel_sha256": "9615daf4a2d1ebbd9f8d42fafdfe89589a32ec4ef247756a639b0b76b82c930c",
+      "captured_at": "2026-12-23T02:28:57.720212+00:00",
+      "sha256": "c77a48cd617135417656354c2fd6f3a19288386e31e091ff6f9935b91448c7de",
+      "pixel_sha256": "ccacf1413224ff1f71a48d8ce45c7bba7ab9cd6439a93305d6acf7dcb43cfcd3",
       "fixture_version": "fictional-v1",
       "validation": "passed",
       "availability": "implemented",
@@ -166,20 +188,26 @@
     "kuche": {
       "source_commit": "7d6540ccc7697988d06a8757b064e92ea28c54e6",
       "source_commit_time": "2026-12-20T16:48:32-06:00",
-      "sequence": 1,
-      "checked_at": "2026-12-23T00:16:23.761977+00:00"
+      "sequence": 2,
+      "checked_at": "2026-12-23T03:50:08.031145+00:00"
     },
     "prismocade": {
       "source_commit": "4ad7c0b3573023d8895a62d466647b140f0c68d0",
       "source_commit_time": "2026-12-22T15:12:09-06:00",
       "sequence": 1,
-      "checked_at": "2026-12-23T00:16:29.620230+00:00"
+      "checked_at": "2026-12-23T02:29:18.232266+00:00"
     },
     "together": {
       "source_commit": "dc25a8ebb7121cbc67e7cb9384479024943fab16",
       "source_commit_time": "2026-12-21T01:47:04-06:00",
       "sequence": 1,
-      "checked_at": "2026-12-23T00:16:31.199950+00:00"
+      "checked_at": "2026-12-23T02:28:57.720212+00:00"
+    },
+    "home": {
+      "source_commit": "e5e0377a3ec0785337641a7bec0fbef690fc8843",
+      "source_commit_time": "2026-12-22T15:12:54-06:00",
+      "sequence": 3,
+      "checked_at": "2026-12-23T03:49:48.778751+00:00"
     }
   }
 }
