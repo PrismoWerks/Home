@@ -36,7 +36,7 @@ jobs:
       - if: github.event_name == 'schedule'
         run: python docs/scripts/registry.py stale
   update:
-    if: github.event_name == 'repository_dispatch'
+    if: github.event_name == 'repository_dispatch' && vars.GALLERY_REMOTE_PROMOTION_ENABLED == 'true'
     needs: validate
     runs-on: ubuntu-latest
     permissions:
