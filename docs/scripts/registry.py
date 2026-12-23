@@ -149,15 +149,36 @@ def render(root, registry):
             cards.append(f'<figure class="verified-capture"><img src="{html.escape(e["path"])}" alt="{html.escape(title)} running application with fictional data" loading="lazy"><figcaption>{html.escape(title)} · {e["availability"]} · {html.escape(e["version"])} · {e["platform"]} · {e["captured_at"][:10]}{context}</figcaption></figure>')
         content = '<section class="wrap section" id="verified-gallery"><h2>Verified application screenshots</h2><p>Actual running application with isolated fictional data. <a href="screenshots/registry.json">Capture provenance</a></p>' + (''.join(cards) if cards else '<p>Verified captures pending. The interactive sample remains available as an illustrative preview.</p>') + '</section>'
         replace_marked(root / f'{product}.html','<!-- verified-gallery:start -->','<!-- verified-gallery:end -->',content)
+    preferred_views = {
+        'home': 'desktop-today', 'together': 'calendar', 'kuche': 'meal-planner',
+        'kids': 'treehouse', 'prismocade': 'arcade-floor',
+    }
     index = root / 'index.html'
-    if index.exists() and '<!-- prismocade-preview:start -->' in index.read_text():
-        arcade = next((entry for entry in rows if entry['product'] == 'prismocade' and entry['view'] == 'arcade-floor'), None)
-        if arcade:
-            width, height = arcade['viewport']
-            preview = f'<img loading="lazy" src="{html.escape(arcade["path"])}" width="{width}" height="{height}" alt="Prismocade arcade floor running application with fictional data">'
+    for product, view in preferred_views.items():
+        entries = [entry for entry in rows if entry['product'] == product]
+        lead = next((entry for entry in entries if entry['view'] == view), entries[0] if entries else None)
+        if lead:
+            width, height = lead['viewport']
+            title = html.escape(lead['view'].replace('-', ' ').title())
+            path = html.escape(lead['path'])
+            name = html.escape(PRODUCTS[product])
+            alt = f'{name} · {title} running application with fictional data'
+            preview = f'<img loading="lazy" src="{path}" width="{width}" height="{height}" alt="{alt}">'
+            caption = 'Actual running application with isolated fictional data.'
+            if lead['fixture_version'] == 'fictional-v2-home-offline':
+                caption += ' Live accounts are disconnected.'
+            hero = (f'<figure style="margin:0"><div class="shot-frame"><div class="screen-top"><span>{name} · {title}</span></div>'
+                    f'<a href="{path}"><img src="{path}" width="{width}" height="{height}" alt="{alt}"></a></div>'
+                    f'<figcaption class="shot-caption">{caption} <a href="#verified-gallery">View all screenshots</a>.</figcaption></figure>')
+            home_hero = hero.replace('href="#verified-gallery"', 'href="home.html#verified-gallery"')
         else:
-            preview = '<img loading="lazy" src="screenshots/prismocade.png" width="1200" height="780" alt="Illustrative Prismocade leisure dashboard">'
-        replace_marked(index, '<!-- prismocade-preview:start -->', '<!-- prismocade-preview:end -->', preview)
+            preview = '<p>Verified application screenshot pending.</p>'
+            hero = home_hero = preview
+        for page, marker, content in ((index, f'{product}-preview', preview),
+                                      (root / f'{product}.html', f'{product}-hero', hero),
+                                      (index, f'{product}-hero', home_hero)):
+            if page.exists() and f'<!-- {marker}:start -->' in page.read_text():
+                replace_marked(page, f'<!-- {marker}:start -->', f'<!-- {marker}:end -->', content)
     fragments=root/'product-readmes';fragments.mkdir(exist_ok=True)
     for product,name in PRODUCTS.items():
         content=[f'# {name} — verified application captures','', 'Actual running application with isolated fictional data.','']
