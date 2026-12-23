@@ -33,7 +33,9 @@ The earlier Pepperwick interface tour remains in `screenshots/overview.png` and 
 <!-- verified-gallery:start -->
 | Product | View | Build | Capture |
 | --- | --- | --- | --- |
-| Prismo Home | desktop-today | e5e0377 | [PNG](screenshots/verified/home/desktop-today-fbe574d1557d47c6.png) |
+| Prismo Home | desktop-today | 0a4edce | [PNG](screenshots/verified/home/desktop-today-933c8bbcd098a761.png) |
+| Prismo Home | growth-dashboard | 0a4edce | [PNG](screenshots/verified/home/growth-dashboard-f4eb4581fbf31cfc.png) |
+| Prismo Home | growth-import-review | 0a4edce | [PNG](screenshots/verified/home/growth-import-review-4eaf420f1a7c1d51.png) |
 | Prismo Kids | adulting-autumn | 07f29d0 | [PNG](screenshots/verified/kids/adulting-autumn-1ddd1df6f3ec9515.png) |
 | Prismo Kids | adulting-dashboard | 07f29d0 | [PNG](screenshots/verified/kids/adulting-dashboard-343bcedb522dc09e.png) |
 | Prismo Kids | adulting-planning | 07f29d0 | [PNG](screenshots/verified/kids/adulting-planning-8d79ba33bd864e82.png) |
