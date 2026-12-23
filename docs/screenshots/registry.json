@@ -2,6 +2,28 @@
   "schema": 1,
   "entries": [
     {
+      "product": "home",
+      "product_name": "Prismo Home",
+      "version": "e5e0377",
+      "source_commit": "e5e0377a3ec0785337641a7bec0fbef690fc8843",
+      "source_commit_time": "2026-12-22T15:12:54-06:00",
+      "view": "desktop-today",
+      "path": "screenshots/verified/home/desktop-today-fbe574d1557d47c6.png",
+      "platform": "linux-native",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-23T03:49:48.778751+00:00",
+      "sha256": "fbe574d1557d47c6a0c812c96e981a4a7e60d5644690d6f3b12d84cff462a598",
+      "pixel_sha256": "1b096593fe415f51d49d23ad5a3e324839472825b820f02a1eb5a89180260ed5",
+      "fixture_version": "fictional-v2-home-offline",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 3
+    },
+    {
       "product": "kids",
       "product_name": "Prismo Kids",
       "version": "4f01086",
@@ -180,6 +202,12 @@
       "source_commit_time": "2026-12-21T01:47:04-06:00",
       "sequence": 1,
       "checked_at": "2026-12-23T00:16:31.199950+00:00"
+    },
+    "home": {
+      "source_commit": "e5e0377a3ec0785337641a7bec0fbef690fc8843",
+      "source_commit_time": "2026-12-22T15:12:54-06:00",
+      "sequence": 3,
+      "checked_at": "2026-12-23T03:49:48.778751+00:00"
     }
   }
 }

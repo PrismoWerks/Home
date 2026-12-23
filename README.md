@@ -71,6 +71,7 @@ Explore [Home, Together, Küche, Prismo Kids and Prismocade](https://prismowerks
 <!-- verified-gallery:start -->
 | Product | View | Build | Capture |
 | --- | --- | --- | --- |
+| Prismo Home | desktop-today | e5e0377 | [PNG](docs/screenshots/verified/home/desktop-today-fbe574d1557d47c6.png) |
 | Prismo Kids | engineering | 4f01086 | [PNG](docs/screenshots/verified/kids/engineering-d5ea14af77623a2d.png) |
 | Prismo Kids | free-build | 4f01086 | [PNG](docs/screenshots/verified/kids/free-build-a6464906a3755581.png) |
 | Prismo Kids | robot-lab | 4f01086 | [PNG](docs/screenshots/verified/kids/robot-lab-a19ca5d6647ddfa7.png) |
