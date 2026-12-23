@@ -34,7 +34,7 @@ Check [Releases](https://github.com/PrismoWerks/Home/releases) for downloads. Wh
 
 ## The PrismoWerks family
 
-Home owns desktop navigation, module setup and daily summaries. Each product has its own responsibility; connections depend on account permissions and compatible versions.
+Home owns desktop navigation, module setup and daily summaries. The desktop dock supports app pinning and reordering, four edge positions, independent dock and icon sizes, and auto-hide or always-visible mode with reserved content space. Each product has its own responsibility; connections depend on account permissions and compatible versions.
 
 | Product | Purpose | Explore |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ Home owns desktop navigation, module setup and daily summaries. Each product has
 | Küche | Recipes, meal planning and groceries | [Repository](https://github.com/PrismoWerks/Kuche) · [Preview](https://prismowerks.github.io/Home/kuche.html) |
 | Prismo Kids | Parent-managed illustrated treehouse, creative play and STEM learning (Inventor City prototype) | [Repository](https://github.com/PrismoWerks/Kids) · [Preview](https://prismowerks.github.io/Home/kids.html) |
 | Prismocade | Retro arcade, games and entertainment | [Repository](https://github.com/PrismoWerks/Prismocade) · [Preview](https://prismowerks.github.io/Home/prismocade.html) |
-| Dollar Bills | Bank accounts, spending, credit, investments and retirement monitoring in Personal → Finance | [Repository](https://github.com/PrismoWerks/Dollar-Bills) |
+| Dollar Bills | Bank accounts, spending, credit, investments and retirement monitoring via its dedicated dock entry | [Repository](https://github.com/PrismoWerks/Dollar-Bills) · [Preview](https://prismowerks.github.io/Home/dollar-bills.html) |
 
 ### Ecosystem previews
 
@@ -55,7 +55,7 @@ These fictional illustrative previews supplement the interface tour above, rathe
 | **Prismo Kids** | **Prismocade** |
 | [![Kids illustrated treehouse with sample stations](docs/screenshots/kids.png)](https://github.com/PrismoWerks/Kids) | [![Prismocade illustrative lounge](docs/screenshots/prismocade.png)](https://prismowerks.github.io/Home/prismocade.html) |
 
-Prismo Kids is a distinct child-facing experience being developed through Together, with paired profiles and parent-managed room and catalog permissions. Explore the [Inventor City gallery](https://prismowerks.github.io/Home/kids.html#inventor-city) for isolated prototype screenshots of town construction, robot customization and cooking. See the [Kids repository](https://github.com/PrismoWerks/Kids) for development status. [Preview documentation](docs/README.md) explains how to reproduce the five product website captures.
+Prismo Kids is a distinct child-facing experience being developed through Together, with paired profiles and parent-managed room and catalog permissions. Explore the [Inventor City gallery](https://prismowerks.github.io/Home/kids.html#inventor-city) for isolated prototype screenshots of town construction, robot customization and cooking. See the [Kids repository](https://github.com/PrismoWerks/Kids) for development status. [Preview documentation](docs/README.md) explains how to reproduce the six product website captures.
 
 ## How-to guides
 
@@ -67,7 +67,7 @@ Use [Issues](https://github.com/PrismoWerks/Home/issues) for bugs and questions.
 
 ## More from PrismoWerks
 
-Explore [Home, Together, Küche, Prismo Kids and Prismocade](https://prismowerks.github.io/Home/) in the PrismoWerks product family.
+Explore [Home, Together, Küche, Prismo Kids, Prismocade and Dollar Bills](https://prismowerks.github.io/Home/) in the PrismoWerks product family.
 
 <!-- verified-gallery:start -->
 | Product | View | Build | Capture |
