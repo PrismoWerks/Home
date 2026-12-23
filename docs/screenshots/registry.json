@@ -26,6 +26,50 @@
     {
       "product": "kids",
       "product_name": "Prismo Kids",
+      "version": "d2d825c",
+      "source_commit": "d2d825cdc9a2345f64b86164e640401d65e869b5",
+      "source_commit_time": "2026-12-22T23:00:06-06:00",
+      "view": "adulting-dashboard",
+      "path": "screenshots/verified/kids/adulting-dashboard-a2179ba4902e429a.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-23T05:01:59.194150+00:00",
+      "sha256": "a2179ba4902e429ae0628ea7ae4961455833842acd2350786d4c5ae99dfb022b",
+      "pixel_sha256": "7e8d9813f8186dad8b6b27cc660d467c19ad399c4e8d30f385f5501c4398caa8",
+      "fixture_version": "fictional-v2-dc25a8ebb712",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 3
+    },
+    {
+      "product": "kids",
+      "product_name": "Prismo Kids",
+      "version": "d2d825c",
+      "source_commit": "d2d825cdc9a2345f64b86164e640401d65e869b5",
+      "source_commit_time": "2026-12-22T23:00:06-06:00",
+      "view": "adulting-planning",
+      "path": "screenshots/verified/kids/adulting-planning-6f9270233e7523ff.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-23T05:01:59.728775+00:00",
+      "sha256": "6f9270233e7523ff96a4ec242da3681048105edb6f7a026f9e89974974e36f33",
+      "pixel_sha256": "4a5bcc6f156a942096c249ea2e8f939c5eb4889d638bee36903f5a44b6b54466",
+      "fixture_version": "fictional-v2-dc25a8ebb712",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 3
+    },
+    {
+      "product": "kids",
+      "product_name": "Prismo Kids",
       "version": "4f01086",
       "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
       "source_commit_time": "2026-12-22T19:22:44-06:00",
@@ -70,6 +114,28 @@
     {
       "product": "kids",
       "product_name": "Prismo Kids",
+      "version": "d2d825c",
+      "source_commit": "d2d825cdc9a2345f64b86164e640401d65e869b5",
+      "source_commit_time": "2026-12-22T23:00:06-06:00",
+      "view": "kids-dashboard",
+      "path": "screenshots/verified/kids/kids-dashboard-267e051ede3b6955.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-23T05:01:57.028754+00:00",
+      "sha256": "267e051ede3b69552b77cc3a133fe8daf173dd002025e2e3c72569e7c874f8a0",
+      "pixel_sha256": "9347fb924bcb9b5fe827bc251c67aa03ffda5f1e55a9f8fc90871286145ec3d4",
+      "fixture_version": "fictional-v2-dc25a8ebb712",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 3
+    },
+    {
+      "product": "kids",
+      "product_name": "Prismo Kids",
       "version": "4f01086",
       "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
       "source_commit_time": "2026-12-22T19:22:44-06:00",
@@ -88,6 +154,50 @@
       "availability": "experimental",
       "privacy_review": "approved",
       "sequence": 2
+    },
+    {
+      "product": "kids",
+      "product_name": "Prismo Kids",
+      "version": "d2d825c",
+      "source_commit": "d2d825cdc9a2345f64b86164e640401d65e869b5",
+      "source_commit_time": "2026-12-22T23:00:06-06:00",
+      "view": "teens-dashboard",
+      "path": "screenshots/verified/kids/teens-dashboard-6025129b95cba096.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-23T05:01:57.951874+00:00",
+      "sha256": "6025129b95cba096b2544423270180c569dd6651f744cf7a2007df0c13abaaf1",
+      "pixel_sha256": "2da55713696830418d39fb33c97c1a96689ae9e24ee89c91b2ebd845f0835b15",
+      "fixture_version": "fictional-v2-dc25a8ebb712",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 3
+    },
+    {
+      "product": "kids",
+      "product_name": "Prismo Kids",
+      "version": "d2d825c",
+      "source_commit": "d2d825cdc9a2345f64b86164e640401d65e869b5",
+      "source_commit_time": "2026-12-22T23:00:06-06:00",
+      "view": "teens-planning",
+      "path": "screenshots/verified/kids/teens-planning-01462fa6d5d83ebf.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-23T05:01:58.494197+00:00",
+      "sha256": "01462fa6d5d83ebf6285c25cbe993861ddfcaef6ee315ac752f8c9a57c4b3a24",
+      "pixel_sha256": "b1e6ef73d6ed16af453d5e4796319d6c1b8119444d947786e8ff9f3313011821",
+      "fixture_version": "fictional-v2-dc25a8ebb712",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 3
     },
     {
       "product": "kids",
@@ -180,10 +290,10 @@
   ],
   "watermarks": {
     "kids": {
-      "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
-      "source_commit_time": "2026-12-22T19:22:44-06:00",
-      "sequence": 2,
-      "checked_at": "2026-12-23T02:49:10.590599+00:00"
+      "source_commit": "d2d825cdc9a2345f64b86164e640401d65e869b5",
+      "source_commit_time": "2026-12-22T23:00:06-06:00",
+      "sequence": 3,
+      "checked_at": "2026-12-23T05:01:54.288353+00:00"
     },
     "kuche": {
       "source_commit": "7d6540ccc7697988d06a8757b064e92ea28c54e6",
