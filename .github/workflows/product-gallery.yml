@@ -13,8 +13,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'docs/screenshots/registry.json'
-      - 'docs/scripts/registry.py'
+      - 'docs/**'
+      - '.github/workflows/product-gallery.yml'
 permissions:
   contents: read
 env:
@@ -101,9 +101,30 @@ jobs:
           if [[ "$AUTO_MERGE" == "true" ]]; then
             gh pr merge "$branch" --auto --squash
           fi
-  verify-live:
-    if: github.event_name == 'push'
+  deploy:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
+        id: deployment
+  verify-live:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    needs: deploy
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
