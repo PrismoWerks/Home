@@ -30,7 +30,18 @@ body{min-height:100vh;background:var(--prismo-wallpaper) center/cover fixed no-r
 .feature-table tbody th { width: 34%; font-weight: 650; }
 .feature-table tbody tr:nth-child(even) { background: #85948c12; }
 
-.dollar-bills-link,.dollar-bills-identity { display:inline-flex;align-items:center;gap:8px; }
-.dollar-bills-link img,.dollar-bills-identity img { flex:none; }
-.dollar-bills-identity { gap:14px;margin-bottom:14px; }
-.dollar-bills-identity .kicker { margin:0; }
+.app-logo-link,.app-identity { display:inline-flex;align-items:center;gap:8px; }
+.app-logo-link img,.app-identity img { flex:none; }
+.app-identity { gap:14px;margin-bottom:14px; }
+.app-identity .kicker { margin:0; }
+
+@media(max-width:1160px) {
+  .nav { flex-wrap:wrap; }
+  .navlinks { flex-wrap:wrap;gap:17px; }
+  .nav>.button { display:none; }
+}
+@media(max-width:590px) {
+  .navlinks { gap:12px; }
+  .navlinks .app-logo-link img { width:18px;height:18px; }
+  .app-identity img { width:56px;height:56px; }
+}
