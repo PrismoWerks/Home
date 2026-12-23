@@ -29,3 +29,8 @@ body{min-height:100vh;background:var(--prismo-wallpaper) center/cover fixed no-r
 .feature-table thead { background: #2a3940; color: #fff; }
 .feature-table tbody th { width: 34%; font-weight: 650; }
 .feature-table tbody tr:nth-child(even) { background: #85948c12; }
+
+.dollar-bills-link,.dollar-bills-identity { display:inline-flex;align-items:center;gap:8px; }
+.dollar-bills-link img,.dollar-bills-identity img { flex:none; }
+.dollar-bills-identity { gap:14px;margin-bottom:14px; }
+.dollar-bills-identity .kicker { margin:0; }
