@@ -38,7 +38,7 @@ The earlier Pepperwick interface tour remains in `screenshots/overview.png` and 
 | Prismo Kids | free-build | 4f01086 | [PNG](screenshots/verified/kids/free-build-a6464906a3755581.png) |
 | Prismo Kids | robot-lab | 4f01086 | [PNG](screenshots/verified/kids/robot-lab-a19ca5d6647ddfa7.png) |
 | Prismo Kids | treehouse | 4f01086 | [PNG](screenshots/verified/kids/treehouse-d7c2f58e66664199.png) |
-| Prismo Küche | meal-planner | 7d6540c | [PNG](screenshots/verified/kuche/meal-planner-5a662c1aeb78ca89.png) |
+| Prismo Küche | meal-planner | 7d6540c | [PNG](screenshots/verified/kuche/meal-planner-8653ce9108868f78.png) |
 | Prismocade | arcade-floor | 4ad7c0b | [PNG](screenshots/verified/prismocade/arcade-floor-3e529a3ba2ff5fe1.png) |
 | Prismo Together | calendar | dc25a8e | [PNG](screenshots/verified/together/calendar-c77a48cd61713541.png) |
 <!-- verified-gallery:end -->

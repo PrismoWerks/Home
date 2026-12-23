@@ -118,20 +118,20 @@
       "source_commit": "7d6540ccc7697988d06a8757b064e92ea28c54e6",
       "source_commit_time": "2026-12-20T16:48:32-06:00",
       "view": "meal-planner",
-      "path": "screenshots/verified/kuche/meal-planner-5a662c1aeb78ca89.png",
+      "path": "screenshots/verified/kuche/meal-planner-8653ce9108868f78.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:23.761977+00:00",
-      "sha256": "5a662c1aeb78ca897dcfd0c1abfcdb2b3e7d0d50af5753ab2c60fa26227e4b23",
-      "pixel_sha256": "de67fa958a68cd27869aa188c9e6d21cc78ee8f5970bdeb3838ae09c5a82cb04",
+      "captured_at": "2026-12-23T03:50:08.031145+00:00",
+      "sha256": "8653ce9108868f7853f1d0a13da7fdfcaabe1f619e8d8a164fb67cfda31fc164",
+      "pixel_sha256": "d8c82ccd20321d3434f629212b94f2d00147d9b8146eb2fd31e0f22cc6eb33fd",
       "fixture_version": "fictional-v1",
       "validation": "passed",
       "availability": "implemented",
       "privacy_review": "approved",
-      "sequence": 1
+      "sequence": 2
     },
     {
       "product": "prismocade",
@@ -188,8 +188,8 @@
     "kuche": {
       "source_commit": "7d6540ccc7697988d06a8757b064e92ea28c54e6",
       "source_commit_time": "2026-12-20T16:48:32-06:00",
-      "sequence": 1,
-      "checked_at": "2026-12-23T00:16:23.761977+00:00"
+      "sequence": 2,
+      "checked_at": "2026-12-23T03:50:08.031145+00:00"
     },
     "prismocade": {
       "source_commit": "4ad7c0b3573023d8895a62d466647b140f0c68d0",
