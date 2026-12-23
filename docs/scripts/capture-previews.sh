@@ -6,7 +6,7 @@ root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 mkdir -p "$work/screenshots"
-for view in home together kuche kids prismocade; do
+for view in home together kuche kids prismocade dollar-bills; do
   HOME="$work" XDG_CONFIG_HOME="$work/config" XDG_CACHE_HOME="$work/cache" \
     XDG_DATA_HOME="$work/data" "$CHROME_BIN" --headless --no-first-run \
     --disable-background-networking --disable-component-update --disable-sync \

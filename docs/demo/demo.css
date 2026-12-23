@@ -34,3 +34,69 @@ body[data-view=kids]{--accent:var(--prismo-blue)}
 body[data-view=prismocade]{--accent:var(--prismo-red)}
 .date{background:#14181deA}
 @media(max-width:490px){.sidebar{border-image:none;border-top:3px solid var(--accent)}}
+
+body[data-view=dollar-bills]{--accent:var(--prismo-green)}
+
+/* Illustrative always-visible dock, sharing the same workspace across products. */
+.app {
+  display:flex;
+  flex-direction:column;
+  height:100dvh;
+  overflow:hidden;
+}
+.main {
+  flex:1;
+  overflow:auto;
+  min-height:0;
+}
+.sidebar {
+  order:2;
+  position:static;
+  flex:none;
+  flex-direction:row;
+  align-items:center;
+  align-self:center;
+  gap:12px;
+  width:max-content;
+  max-width:calc(100% - 24px);
+  margin:8px 12px 14px;
+  padding:7px 9px;
+  border:1px solid var(--prismo-line);
+  border-radius:18px;
+  background:#171b1f;
+  box-shadow:0 8px 24px #0006;
+}
+.sidebar .brand {
+  display:flex;
+  font-size:0;
+  flex:none;
+  gap:0;
+  padding:5px;
+}
+.sidebar .brand img { width:26px;height:26px; }
+.sidebar .brand span,.sidebar .nav-label,.sidebar footer { display:none; }
+.sidebar nav { min-width:0; }
+.nav {
+  display:flex;
+  gap:4px;
+  overflow-x:auto;
+  scrollbar-width:thin;
+}
+.nav a {
+  flex:none;
+  flex-direction:column;
+  justify-content:center;
+  gap:5px;
+  min-width:58px;
+  min-height:44px;
+  padding:7px 11px;
+  font-size:11px;
+  border-radius:11px;
+  white-space:nowrap;
+}
+.nav a i { width:11px;height:11px;border-radius:4px; }
+.nav .active { box-shadow:none;background:#30343a; }
+@media(max-width:490px) {
+  .sidebar { gap:5px;margin-bottom:8px; }
+  .nav a { padding:6px 9px;min-width:50px; }
+}

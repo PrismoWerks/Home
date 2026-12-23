@@ -35,7 +35,7 @@ for (const button of document.querySelectorAll('[data-station]')) {
 }
 window.addEventListener('hashchange', () => {
   showPage();
-  requestAnimationFrame(() => window.scrollTo(0, 0));
+  requestAnimationFrame(() => document.querySelector('.main').scrollTo(0, 0));
 });
 showPage();
-requestAnimationFrame(() => window.scrollTo(0, 0));
+requestAnimationFrame(() => document.querySelector('.main').scrollTo(0, 0));
