@@ -15,6 +15,8 @@ class RegistryTest(unittest.TestCase):
             registry=root/'screenshots/registry.json'
             registry.write_text('{"schema":1,"entries":[],"watermarks":{}}')
             for product in PRODUCTS:(root/f'{product}.html').write_text('<main></main>')
+            (root/'index.html').write_text('<!-- kids-preview:start -->\n<!-- kids-preview:end -->')
+            (root/'kids.html').write_text('<main><!-- kids-hero:start -->\n<!-- kids-hero:end --></main>')
             (root/'README.md').write_text('Gallery')
             (root.parent/'README.md').write_text('Products')
             bundle=Path(temp)/'bundle';bundle.mkdir()
@@ -27,6 +29,9 @@ class RegistryTest(unittest.TestCase):
                 (bundle/'manifest.json').write_text(json.dumps(dict(schema=1,entries=[row])))
             write_bundle(1,'2026-12-20T00:00:00Z','a'*40,'red')
             merge(root,bundle);old=load_registry(root)['entries'][0]
+            self.assertIn(old['path'], (root/'index.html').read_text())
+            self.assertIn(old['path'], (root/'kids.html').read_text())
+            self.assertIn('Actual running application', (root/'kids.html').read_text())
             write_bundle(2,'2026-12-21T00:00:00Z','b'*40,'red')
             merge(root,bundle)
             self.assertEqual(load_registry(root)['entries'][0],old)
