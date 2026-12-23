@@ -149,6 +149,15 @@ def render(root, registry):
             cards.append(f'<figure class="verified-capture"><img src="{html.escape(e["path"])}" alt="{html.escape(title)} running application with fictional data" loading="lazy"><figcaption>{html.escape(title)} · {e["availability"]} · {html.escape(e["version"])} · {e["platform"]} · {e["captured_at"][:10]}{context}</figcaption></figure>')
         content = '<section class="wrap section" id="verified-gallery"><h2>Verified application screenshots</h2><p>Actual running application with isolated fictional data. <a href="screenshots/registry.json">Capture provenance</a></p>' + (''.join(cards) if cards else '<p>Verified captures pending. The interactive sample remains available as an illustrative preview.</p>') + '</section>'
         replace_marked(root / f'{product}.html','<!-- verified-gallery:start -->','<!-- verified-gallery:end -->',content)
+    index = root / 'index.html'
+    if index.exists() and '<!-- prismocade-preview:start -->' in index.read_text():
+        arcade = next((entry for entry in rows if entry['product'] == 'prismocade' and entry['view'] == 'arcade-floor'), None)
+        if arcade:
+            width, height = arcade['viewport']
+            preview = f'<img loading="lazy" src="{html.escape(arcade["path"])}" width="{width}" height="{height}" alt="Prismocade arcade floor running application with fictional data">'
+        else:
+            preview = '<img loading="lazy" src="screenshots/prismocade.png" width="1200" height="780" alt="Illustrative Prismocade leisure dashboard">'
+        replace_marked(index, '<!-- prismocade-preview:start -->', '<!-- prismocade-preview:end -->', preview)
     fragments=root/'product-readmes';fragments.mkdir(exist_ok=True)
     for product,name in PRODUCTS.items():
         content=[f'# {name} — verified application captures','', 'Actual running application with isolated fictional data.','']
