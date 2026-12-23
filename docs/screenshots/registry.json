@@ -162,15 +162,15 @@
       "source_commit": "dc25a8ebb7121cbc67e7cb9384479024943fab16",
       "source_commit_time": "2026-12-21T01:47:04-06:00",
       "view": "calendar",
-      "path": "screenshots/verified/together/calendar-5d00c41858f91b19.png",
+      "path": "screenshots/verified/together/calendar-c77a48cd61713541.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:31.199950+00:00",
-      "sha256": "5d00c41858f91b197dad0498987017a5853d6068fe07c3e225b7f1045d0e9acf",
-      "pixel_sha256": "9615daf4a2d1ebbd9f8d42fafdfe89589a32ec4ef247756a639b0b76b82c930c",
+      "captured_at": "2026-12-23T02:28:57.720212+00:00",
+      "sha256": "c77a48cd617135417656354c2fd6f3a19288386e31e091ff6f9935b91448c7de",
+      "pixel_sha256": "ccacf1413224ff1f71a48d8ce45c7bba7ab9cd6439a93305d6acf7dcb43cfcd3",
       "fixture_version": "fictional-v1",
       "validation": "passed",
       "availability": "implemented",
@@ -201,7 +201,7 @@
       "source_commit": "dc25a8ebb7121cbc67e7cb9384479024943fab16",
       "source_commit_time": "2026-12-21T01:47:04-06:00",
       "sequence": 1,
-      "checked_at": "2026-12-23T00:16:31.199950+00:00"
+      "checked_at": "2026-12-23T02:28:57.720212+00:00"
     },
     "home": {
       "source_commit": "e5e0377a3ec0785337641a7bec0fbef690fc8843",
