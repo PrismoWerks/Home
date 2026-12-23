@@ -140,15 +140,15 @@
       "source_commit": "4ad7c0b3573023d8895a62d466647b140f0c68d0",
       "source_commit_time": "2026-12-22T15:12:09-06:00",
       "view": "arcade-floor",
-      "path": "screenshots/verified/prismocade/arcade-floor-18dc0cfc291193f5.png",
+      "path": "screenshots/verified/prismocade/arcade-floor-3e529a3ba2ff5fe1.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:29.620230+00:00",
-      "sha256": "18dc0cfc291193f53f2fe3c938a0c3988f2787d2160121d4a267a0f5befc4f6c",
-      "pixel_sha256": "ee8d3fc562277f542a4340c9ec0006f935043bd9ac01b001fd41760fc6379b5b",
+      "captured_at": "2026-12-23T02:29:18.232266+00:00",
+      "sha256": "3e529a3ba2ff5fe15e2ba1a819b3afaca31a2d95a58b2bdd7cff93ac6737c102",
+      "pixel_sha256": "4f5b8aacf4b3935d7e149dc4129b41b357c2624c530fa8fa855a708f300b26f5",
       "fixture_version": "fictional-v1",
       "validation": "passed",
       "availability": "implemented",
@@ -195,7 +195,7 @@
       "source_commit": "4ad7c0b3573023d8895a62d466647b140f0c68d0",
       "source_commit_time": "2026-12-22T15:12:09-06:00",
       "sequence": 1,
-      "checked_at": "2026-12-23T00:16:29.620230+00:00"
+      "checked_at": "2026-12-23T02:29:18.232266+00:00"
     },
     "together": {
       "source_commit": "dc25a8ebb7121cbc67e7cb9384479024943fab16",
