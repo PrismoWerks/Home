@@ -1,0 +1,125 @@
+name: Verified product gallery
+on:
+  repository_dispatch:
+    types: [product-capture-reviewed]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 8 * * 1'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'README.md'
+      - '.github/workflows/product-gallery.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/screenshots/registry.json'
+      - 'docs/scripts/registry.py'
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+concurrency:
+  group: product-gallery-${{ github.event_name == 'repository_dispatch' && 'update' || github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install Pillow==11.3.0
+      - run: python docs/scripts/registry.py validate
+      - run: python docs/scripts/registry.py render && git diff --exit-code
+      - run: python -m unittest discover -s docs/scripts -p 'test_registry.py'
+      - if: github.event_name == 'schedule'
+        run: python docs/scripts/registry.py stale
+  update:
+    if: github.event_name == 'repository_dispatch'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      STAGING_REF: ${{ github.event.client_payload.ref }}
+      STAGING_COMMIT: ${{ github.event.client_payload.commit }}
+      GH_TOKEN: ${{ secrets.GALLERY_PR_TOKEN }}
+      AUTO_MERGE: ${{ vars.AUTO_MERGE_PRODUCT_CAPTURES }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.GALLERY_PR_TOKEN }}
+      - run: python -m pip install Pillow==11.3.0
+      - name: Verify reviewed public bundle and create a website PR
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$STAGING_REF" =~ ^capture-bundle/(home|together|kuche|kids|prismocade)/[0-9]+-[0-9]+$ ]]
+          [[ "$STAGING_COMMIT" =~ ^[a-f0-9]{40}$ ]]
+          git fetch origin "refs/heads/$STAGING_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$STAGING_COMMIT"
+          mkdir -p "$RUNNER_TEMP/bundle"
+          # Read blob bytes, never execute or checkout staged branch source.
+          python - <<'PY'
+          import os,pathlib,re,subprocess
+          dest=pathlib.Path(os.environ['RUNNER_TEMP'])/'bundle'
+          revision=os.environ['STAGING_COMMIT']
+          names=subprocess.check_output(['git','ls-tree','-r','--name-only',revision,'capture-bundle'],text=True).splitlines()
+          if not 1<len(names)<=31: raise ValueError('Unexpected bundle size')
+          for name in names:
+              if not re.fullmatch(r'capture-bundle/(manifest\.json|[a-z][a-z0-9-]{0,63}\.png)',name): raise ValueError('Unexpected filename')
+              size=int(subprocess.check_output(['git','cat-file','-s',revision+':'+name]))
+              if size>12000000:raise ValueError('Oversized bundle file')
+              (dest/pathlib.Path(name).name).write_bytes(subprocess.check_output(['git','show',revision+':'+name]))
+          PY
+          git config user.name "Prismo Product Captures"
+          git config user.email "actions@users.noreply.github.com"
+          # Accumulate changes in a single reviewed PR so concurrent products cannot clobber one another.
+          branch=$(gh pr list --state open --base main --limit 100 --json headRefName --jq '.[] | select(.headRefName | startswith("automation/verified-product-gallery-")) | .headRefName' | head -1)
+          if [[ -n "$branch" ]]; then
+            git fetch origin "$branch"
+            git switch -c "$branch" "origin/$branch"
+            git merge --no-edit origin/main
+          else
+            branch="automation/verified-product-gallery-$GITHUB_RUN_ID"
+            git switch -c "$branch"
+          fi
+          python docs/scripts/registry.py merge --bundle "$RUNNER_TEMP/bundle"
+          python docs/scripts/registry.py validate
+          python -m unittest discover -s docs/scripts -p 'test_registry.py'
+          git add docs/screenshots/registry.json docs/screenshots/verified docs/product-readmes docs/*.html docs/README.md README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update verified product screenshot registry"
+          git push origin "HEAD:refs/heads/$branch"
+          if [[ -z "$(gh pr list --state open --head "$branch" --json number --jq '.[].number')" ]]; then
+            gh pr create --base main --head "$branch" --title "Update verified product galleries" --body "Reviewed fictional application capture bundles. Registry checksum and provenance checks passed."
+          fi
+          if [[ "$AUTO_MERGE" == "true" ]]; then
+            gh pr merge "$branch" --auto --squash
+          fi
+  verify-live:
+    if: github.event_name == 'push'
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify existing GitHub Pages deployment
+        run: |
+          set -euo pipefail
+          for attempt in {1..30}; do
+            if curl -fsS "https://prismowerks.github.io/Home/screenshots/registry.json?revision=$GITHUB_SHA" -o "$RUNNER_TEMP/live.json" && cmp docs/screenshots/registry.json "$RUNNER_TEMP/live.json"; then
+              python - <<'PY'
+          import hashlib,json,urllib.request
+          for row in json.load(open('docs/screenshots/registry.json'))['entries']:
+              with urllib.request.urlopen('https://prismowerks.github.io/Home/'+row['path'],timeout=15) as response:
+                  assert hashlib.sha256(response.read()).hexdigest()==row['sha256']
+          PY
+              exit 0
+            fi
+            sleep 15
+          done
+          exit 1

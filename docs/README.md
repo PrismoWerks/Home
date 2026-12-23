@@ -29,3 +29,31 @@ CHROME_BIN=/path/to/chromium docs/scripts/capture-previews.sh
 The script renders each demo view from its local HTML with isolated temporary browser profiles. Add `CHROME_EXTRA_FLAGS=--no-sandbox` only in an isolated execution environment if required. Review all five captures before sharing them. The fictional-data banner must remain visible; these are product previews, not evidence of a live app's implementation or release status.
 
 The earlier Pepperwick interface tour remains in `screenshots/overview.png` and the Home README gallery. Current five-product site imagery comes from `demo/`.
+
+<!-- verified-gallery:start -->
+| Product | View | Build | Capture |
+| --- | --- | --- | --- |
+| Prismo Kids | engineering | 58de3d0 | [PNG](screenshots/verified/kids/engineering-9034c5379a2081d8.png) |
+| Prismo Kids | free-build | 58de3d0 | [PNG](screenshots/verified/kids/free-build-1d4ee5716ec31b32.png) |
+| Prismo Kids | robot-lab | 58de3d0 | [PNG](screenshots/verified/kids/robot-lab-75ee62b1e02e7cbb.png) |
+| Prismo Kids | treehouse | 58de3d0 | [PNG](screenshots/verified/kids/treehouse-5cb805c02bd0e37c.png) |
+| Prismo Küche | meal-planner | 7d6540c | [PNG](screenshots/verified/kuche/meal-planner-5a662c1aeb78ca89.png) |
+| Prismocade | arcade-floor | 4ad7c0b | [PNG](screenshots/verified/prismocade/arcade-floor-18dc0cfc291193f5.png) |
+| Prismo Together | calendar | dc25a8e | [PNG](screenshots/verified/together/calendar-5d00c41858f91b19.png) |
+<!-- verified-gallery:end -->
+
+## Verified capture publishing
+
+The registry at [screenshots/registry.json](screenshots/registry.json) is the authority for verified gallery screenshots, build provenance and feature status. Existing illustrative demo screenshots remain labeled as previews. The registry generates each product page gallery, [product README fragments](product-readmes/), this README and the repository README.
+
+Private development workflows capture immutable tested source on an isolated, fictional-data profile. Only reviewed PNG pixels and a strict manifest can enter the public staging branch. The central repository-dispatch workflow verifies checksums, rejects older builds, accumulates concurrent product changes in a single update PR, and checks generated files. A failed capture leaves the previous registry and images available. No private repository checkout or private-read credential is used by the public workflow.
+
+### Activation and review gates
+
+- Enable the private capture workflows on each product's default and tested development branches. Home uses the existing desktop-tested release push and a dedicated Linux runner with a verified source-only desktop baseline, an isolated display and network namespace; it must not be an enrolled production laptop or have personal data mounts.
+- Configure the private environment `product-capture-review` with required reviewers and the public-Home-only `PUBLIC_GALLERY_TOKEN`. Review the screenshot artifact before approving. Set `PUBLIC_CAPTURE_ENABLED=true` only after the review environment is configured. Kids also needs a read-only credential for its pinned Together fixture checkout.
+- Configure `GALLERY_PR_TOKEN` on the public site repository (public Home only, contents and pull request access), and protect `main` with the registry workflow and required review rules. Optionally enable `AUTO_MERGE_PRODUCT_CAPTURES` after branch protection and required validation are active. Automatic merge uses GitHub's normal required checks.
+- Each product supports manual refresh, tested-branch pushes, published releases, weekly refresh, and the `product-update` or `screenshot-refresh` repository dispatch event. Optional private Home notifications run only for other product releases, not dispatch-triggered updates.
+- After merge, the existing GitHub Pages deployment is checked against the registry and screenshot hashes. If verification fails, investigate the Pages deployment. Revert the website PR through a reviewed rollback PR to restore the previous registry; historical content-addressed PNGs and Git revisions remain available.
+
+Run locally with `python docs/scripts/registry.py validate`, `python -m unittest discover -s docs/scripts -p test_registry.py`, and `python docs/scripts/registry.py render`. A missing or stale product view is reported by `python docs/scripts/registry.py stale`.

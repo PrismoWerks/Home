@@ -67,3 +67,15 @@ Use [Issues](https://github.com/PrismoWerks/Home/issues) for bugs and questions.
 ## More from PrismoWerks
 
 Explore [Home, Together, Küche, Prismo Kids and Prismocade](https://prismowerks.github.io/Home/) in the PrismoWerks product family.
+
+<!-- verified-gallery:start -->
+| Product | View | Build | Capture |
+| --- | --- | --- | --- |
+| Prismo Kids | engineering | 58de3d0 | [PNG](docs/screenshots/verified/kids/engineering-9034c5379a2081d8.png) |
+| Prismo Kids | free-build | 58de3d0 | [PNG](docs/screenshots/verified/kids/free-build-1d4ee5716ec31b32.png) |
+| Prismo Kids | robot-lab | 58de3d0 | [PNG](docs/screenshots/verified/kids/robot-lab-75ee62b1e02e7cbb.png) |
+| Prismo Kids | treehouse | 58de3d0 | [PNG](docs/screenshots/verified/kids/treehouse-5cb805c02bd0e37c.png) |
+| Prismo Küche | meal-planner | 7d6540c | [PNG](docs/screenshots/verified/kuche/meal-planner-5a662c1aeb78ca89.png) |
+| Prismocade | arcade-floor | 4ad7c0b | [PNG](docs/screenshots/verified/prismocade/arcade-floor-18dc0cfc291193f5.png) |
+| Prismo Together | calendar | dc25a8e | [PNG](docs/screenshots/verified/together/calendar-5d00c41858f91b19.png) |
+<!-- verified-gallery:end -->

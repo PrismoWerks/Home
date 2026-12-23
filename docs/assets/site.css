@@ -15,3 +15,9 @@ body{min-height:100vh;background:var(--prismo-wallpaper) center/cover fixed no-r
 .module{border-top:2px solid var(--accent,var(--prismo-red));box-shadow:0 10px 24px #0004}
 .shot-frame,.status{background:#14181deF;border-color:var(--prismo-line)}
 .section{border-color:#66747b66}
+
+#kids-platform {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+#kids-platform .section-intro {grid-column:1/-1}
+.verified-capture {margin:24px 0}
+.verified-capture img {width:100%;height:auto;border-radius:12px}
+.verified-capture figcaption {margin-top:8px;color:#c0cbd2}
