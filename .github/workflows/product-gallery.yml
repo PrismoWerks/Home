@@ -132,7 +132,7 @@ jobs:
         run: |
           set -euo pipefail
           for attempt in {1..30}; do
-            if curl -fsS "https://prismowerks.github.io/Home/screenshots/registry.json?revision=$GITHUB_SHA" -o "$RUNNER_TEMP/live.json" && cmp docs/screenshots/registry.json "$RUNNER_TEMP/live.json"; then
+            if curl -fsSL "https://prismowerks.github.io/Home/screenshots/registry.json?revision=$GITHUB_SHA" -o "$RUNNER_TEMP/live.json" && cmp docs/screenshots/registry.json "$RUNNER_TEMP/live.json"; then
               python - <<'PY'
           import hashlib,json,urllib.request
           for row in json.load(open('docs/screenshots/registry.json'))['entries']:
