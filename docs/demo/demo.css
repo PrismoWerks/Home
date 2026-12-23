@@ -100,3 +100,6 @@ body[data-view=dollar-bills]{--accent:var(--prismo-green)}
   .sidebar { gap:5px;margin-bottom:8px; }
   .nav a { padding:6px 9px;min-width:50px; }
 }
+
+.nav a[data-page=dollar-bills] img { display:block;width:22px;height:22px; }
+.dollar-bills-demo-brand { display:flex;align-items:center;gap:9px; }
