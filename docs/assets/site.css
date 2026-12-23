@@ -21,3 +21,11 @@ body{min-height:100vh;background:var(--prismo-wallpaper) center/cover fixed no-r
 .verified-capture {margin:24px 0}
 .verified-capture img {width:100%;height:auto;border-radius:12px}
 .verified-capture figcaption {margin-top:8px;color:#c0cbd2}
+.stage-cards { margin-bottom: 24px; }
+.feature-table-wrap { overflow-x: auto; margin-top: 24px; border: 1px solid var(--line); border-radius: 14px; }
+.feature-table { border-collapse: collapse; width: 100%; min-width: 720px; text-align: left; font-size: .91rem; }
+.feature-table caption { text-align: left; font-weight: 750; padding: 18px; }
+.feature-table th,.feature-table td { border-top: 1px solid var(--line); padding: 13px 16px; vertical-align: top; }
+.feature-table thead { background: #2a3940; color: #fff; }
+.feature-table tbody th { width: 34%; font-weight: 650; }
+.feature-table tbody tr:nth-child(even) { background: #85948c12; }
