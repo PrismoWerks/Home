@@ -43,6 +43,7 @@ Home owns desktop navigation, module setup and daily summaries. Each product has
 | Küche | Recipes, meal planning and groceries | [Repository](https://github.com/PrismoWerks/Kuche) · [Preview](https://prismowerks.github.io/Home/kuche.html) |
 | Prismo Kids | Parent-managed illustrated treehouse, creative play and STEM learning (Inventor City prototype) | [Repository](https://github.com/PrismoWerks/Kids) · [Preview](https://prismowerks.github.io/Home/kids.html) |
 | Prismocade | Retro arcade, games and entertainment | [Repository](https://github.com/PrismoWerks/Prismocade) · [Preview](https://prismowerks.github.io/Home/prismocade.html) |
+| Dollar Bills | Bank accounts, spending, credit, investments and retirement monitoring in Personal → Finance | [Repository](https://github.com/PrismoWerks/Dollar-Bills) |
 
 ### Ecosystem previews
 
