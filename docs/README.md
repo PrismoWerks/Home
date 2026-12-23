@@ -34,9 +34,14 @@ The earlier Pepperwick interface tour remains in `screenshots/overview.png` and 
 | Product | View | Build | Capture |
 | --- | --- | --- | --- |
 | Prismo Home | desktop-today | e5e0377 | [PNG](screenshots/verified/home/desktop-today-fbe574d1557d47c6.png) |
+| Prismo Kids | adulting-dashboard | d2d825c | [PNG](screenshots/verified/kids/adulting-dashboard-a2179ba4902e429a.png) |
+| Prismo Kids | adulting-planning | d2d825c | [PNG](screenshots/verified/kids/adulting-planning-6f9270233e7523ff.png) |
 | Prismo Kids | engineering | 4f01086 | [PNG](screenshots/verified/kids/engineering-d5ea14af77623a2d.png) |
 | Prismo Kids | free-build | 4f01086 | [PNG](screenshots/verified/kids/free-build-a6464906a3755581.png) |
+| Prismo Kids | kids-dashboard | d2d825c | [PNG](screenshots/verified/kids/kids-dashboard-267e051ede3b6955.png) |
 | Prismo Kids | robot-lab | 4f01086 | [PNG](screenshots/verified/kids/robot-lab-a19ca5d6647ddfa7.png) |
+| Prismo Kids | teens-dashboard | d2d825c | [PNG](screenshots/verified/kids/teens-dashboard-6025129b95cba096.png) |
+| Prismo Kids | teens-planning | d2d825c | [PNG](screenshots/verified/kids/teens-planning-01462fa6d5d83ebf.png) |
 | Prismo Kids | treehouse | 4f01086 | [PNG](screenshots/verified/kids/treehouse-d7c2f58e66664199.png) |
 | Prismo Küche | meal-planner | 7d6540c | [PNG](screenshots/verified/kuche/meal-planner-8653ce9108868f78.png) |
 | Prismocade | arcade-floor | 4ad7c0b | [PNG](screenshots/verified/prismocade/arcade-floor-3e529a3ba2ff5fe1.png) |
