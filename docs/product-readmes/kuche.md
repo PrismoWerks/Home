@@ -7,4 +7,3 @@ Actual running application with isolated fictional data.
 ![meal-planner](../screenshots/verified/kuche/meal-planner-5a662c1aeb78ca89.png)
 
 implemented · 7d6540c · 2026-12-23
-

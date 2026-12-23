@@ -155,7 +155,7 @@ def render(root, registry):
             if entry['product']==product:
                 content.extend([f'## {entry["view"].replace("-", " ").title()}', '', f'![{entry["view"]}](../{entry["path"]})', '', f'{entry["availability"]} · {entry["version"]} · {entry["captured_at"][:10]}',''])
         if len(content)==4:content.append('Verified captures pending.')
-        (fragments/f'{product}.md').write_text('\n'.join(content)+'\n')
+        (fragments/f'{product}.md').write_text('\n'.join(content).rstrip()+'\n')
     table = ['| Product | View | Build | Capture |', '| --- | --- | --- | --- |']
     for e in rows:
         table.append(f'| {e["product_name"]} | {e["view"]} | {e["version"]} | [PNG]({e["path"]}) |')
