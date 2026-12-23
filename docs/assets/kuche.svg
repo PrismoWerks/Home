@@ -1,11 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
-  <defs><linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#61442a"/><stop offset="1" stop-color="#281f1b"/></linearGradient><linearGradient id="pot" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe0a1"/><stop offset="1" stop-color="#dca45c"/></linearGradient></defs>
-  <rect x="2" y="2" width="92" height="92" rx="22" fill="url(#tile)" stroke="#d8b573" stroke-width="3"/>
-  <path d="M33 26c-6-5 5-9 0-15m15 15c-6-5 5-9 0-15m15 15c-6-5 5-9 0-15" fill="none" stroke="#edd9a1" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M16 49h14m36 0h14" fill="none" stroke="#f2c879" stroke-width="8" stroke-linecap="round"/>
-  <path d="M24 40h48v21c0 11-8 18-18 18H42c-10 0-18-7-18-18z" fill="url(#pot)" stroke="#5e3a27" stroke-width="3"/>
-  <path d="M18 38h60" fill="none" stroke="#f6d78c" stroke-width="6" stroke-linecap="round"/>
-  <path d="M41 32v-5h14v5" fill="none" stroke="#f6d78c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M48 52c-11 0-13 13 0 17 13-4 11-17 0-17z" fill="#527e59"/>
-  <path d="m48 53 6-8" fill="none" stroke="#9bd3a2" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none">
+  <path d="M16 66a32 32 0 0 1 64 0" stroke="#e0bc79" stroke-width="10" stroke-linecap="round"/>
+  <path d="M12 76h72" stroke="#e0bc79" stroke-width="10" stroke-linecap="round"/>
+  <path d="M48 24v-8" stroke="#f1e1be" stroke-width="10" stroke-linecap="round"/>
 </svg>
