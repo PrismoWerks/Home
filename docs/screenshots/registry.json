@@ -4,90 +4,90 @@
     {
       "product": "kids",
       "product_name": "Prismo Kids",
-      "version": "58de3d0",
-      "source_commit": "58de3d07f63b825c0bf0bc87b172c6e3c71cf472",
-      "source_commit_time": "2026-12-22T18:16:09-06:00",
+      "version": "4f01086",
+      "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
+      "source_commit_time": "2026-12-22T19:22:44-06:00",
       "view": "engineering",
-      "path": "screenshots/verified/kids/engineering-9034c5379a2081d8.png",
+      "path": "screenshots/verified/kids/engineering-d5ea14af77623a2d.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:26.092704+00:00",
-      "sha256": "9034c5379a2081d89277183fe22bcd1daf073d990d503fe5bc5a9e8f999c3efb",
-      "pixel_sha256": "df26fc535445d73a68d8313a920c382b3c45f5342ef935080c2e4351793045ea",
+      "captured_at": "2026-12-23T02:49:11.938595+00:00",
+      "sha256": "d5ea14af77623a2d9aa796300d682d5eee6820dcd5f7477408d2a3db07317291",
+      "pixel_sha256": "dcf023c92043d9792d5a3808cd9f838f144a2390f46b6382ddf51cef53aaea54",
       "fixture_version": "fictional-v1-dc25a8ebb712",
       "validation": "passed",
       "availability": "experimental",
       "privacy_review": "approved",
-      "sequence": 1
+      "sequence": 2
     },
     {
       "product": "kids",
       "product_name": "Prismo Kids",
-      "version": "58de3d0",
-      "source_commit": "58de3d07f63b825c0bf0bc87b172c6e3c71cf472",
-      "source_commit_time": "2026-12-22T18:16:09-06:00",
+      "version": "4f01086",
+      "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
+      "source_commit_time": "2026-12-22T19:22:44-06:00",
       "view": "free-build",
-      "path": "screenshots/verified/kids/free-build-1d4ee5716ec31b32.png",
+      "path": "screenshots/verified/kids/free-build-a6464906a3755581.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:25.541683+00:00",
-      "sha256": "1d4ee5716ec31b32203fa8409c05103c4b6b41131bda1ec2c09b0d226cc13e9f",
-      "pixel_sha256": "20793ce3b6aa0618227781a13d9df21cbbe7754b837eeb2e8b95bd9c095a6d11",
+      "captured_at": "2026-12-23T02:49:11.301544+00:00",
+      "sha256": "a6464906a3755581e828696d9066ce15fe8f20c0cc813340bfe986d274fb9b9a",
+      "pixel_sha256": "9f6026bf8c34bfb4198947636ae77b05bd2bb7a9920e3b9022872d45b7731ecf",
       "fixture_version": "fictional-v1-dc25a8ebb712",
       "validation": "passed",
       "availability": "experimental",
       "privacy_review": "approved",
-      "sequence": 1
+      "sequence": 2
     },
     {
       "product": "kids",
       "product_name": "Prismo Kids",
-      "version": "58de3d0",
-      "source_commit": "58de3d07f63b825c0bf0bc87b172c6e3c71cf472",
-      "source_commit_time": "2026-12-22T18:16:09-06:00",
+      "version": "4f01086",
+      "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
+      "source_commit_time": "2026-12-22T19:22:44-06:00",
       "view": "robot-lab",
-      "path": "screenshots/verified/kids/robot-lab-75ee62b1e02e7cbb.png",
+      "path": "screenshots/verified/kids/robot-lab-a19ca5d6647ddfa7.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:26.616576+00:00",
-      "sha256": "75ee62b1e02e7cbb8a3bda87382fe4d67397124211b1b2f80f4fb731ce9696c3",
-      "pixel_sha256": "a97d33a57e7d26164226af1616c0f6fcae16e972f593b969569fbac2c15ceb52",
+      "captured_at": "2026-12-23T02:49:12.492344+00:00",
+      "sha256": "a19ca5d6647ddfa74809c100c6c8cc012fb0d46ee477a9f42abf0ac8fcbe69cd",
+      "pixel_sha256": "2a6025ade553a5729e8cd5aa1eee5b8189900b23234781acd97c7d16f789ab30",
       "fixture_version": "fictional-v1-dc25a8ebb712",
       "validation": "passed",
       "availability": "experimental",
       "privacy_review": "approved",
-      "sequence": 1
+      "sequence": 2
     },
     {
       "product": "kids",
       "product_name": "Prismo Kids",
-      "version": "58de3d0",
-      "source_commit": "58de3d07f63b825c0bf0bc87b172c6e3c71cf472",
-      "source_commit_time": "2026-12-22T18:16:09-06:00",
+      "version": "4f01086",
+      "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
+      "source_commit_time": "2026-12-22T19:22:44-06:00",
       "view": "treehouse",
-      "path": "screenshots/verified/kids/treehouse-5cb805c02bd0e37c.png",
+      "path": "screenshots/verified/kids/treehouse-d7c2f58e66664199.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T00:16:24.898138+00:00",
-      "sha256": "5cb805c02bd0e37c975da421effd5817a5d107a82d5b8d91fc72aac14d905d6f",
-      "pixel_sha256": "a308a29edc45609665e8d1a8e5b15559003c3b79284fc2fff11968fba3df7b2f",
+      "captured_at": "2026-12-23T02:49:10.590599+00:00",
+      "sha256": "d7c2f58e66664199d52308f8d7c99a7d9161616d8d61fafaf660eb32d2ea9ac6",
+      "pixel_sha256": "169e187c67e2d03183260bab59bcefba2eddf06de62431c4100147d8868aecff",
       "fixture_version": "fictional-v1-dc25a8ebb712",
       "validation": "passed",
       "availability": "implemented",
       "privacy_review": "approved",
-      "sequence": 1
+      "sequence": 2
     },
     {
       "product": "kuche",
@@ -158,10 +158,10 @@
   ],
   "watermarks": {
     "kids": {
-      "source_commit": "58de3d07f63b825c0bf0bc87b172c6e3c71cf472",
-      "source_commit_time": "2026-12-22T18:16:09-06:00",
-      "sequence": 1,
-      "checked_at": "2026-12-23T00:16:24.898138+00:00"
+      "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
+      "source_commit_time": "2026-12-22T19:22:44-06:00",
+      "sequence": 2,
+      "checked_at": "2026-12-23T02:49:10.590599+00:00"
     },
     "kuche": {
       "source_commit": "7d6540ccc7697988d06a8757b064e92ea28c54e6",
