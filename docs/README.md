@@ -29,7 +29,7 @@ CHROME_BIN=/path/to/chromium docs/scripts/capture-previews.sh
 
 The script renders each demo view from its local HTML with isolated temporary browser profiles. Add `CHROME_EXTRA_FLAGS=--no-sandbox` only in an isolated execution environment if required. Review all six captures before sharing them. The fictional-data banner must remain visible; these are product previews, not evidence of a live app's implementation or release status.
 
-The earlier Pepperwick interface tour remains in `screenshots/overview.png` and the Home README gallery. Current six-product site imagery comes from `demo/`.
+The earlier Pepperwick interface tour remains in `screenshots/overview.png` and the Home README gallery. The interactive demo and its six illustrative captures are separate from the reviewed running-app gallery.
 
 <!-- verified-gallery:start -->
 | Product | View | Build | Capture |
