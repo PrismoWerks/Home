@@ -146,8 +146,21 @@ def render(root, registry):
         for e in entries:
             title = e['view'].replace('-', ' ').title()
             context = ' · Offline fixture; live accounts disconnected' if e['fixture_version']=='fictional-v2-home-offline' else ''
-            cards.append(f'<figure class="verified-capture"><img src="{html.escape(e["path"])}" alt="{html.escape(title)} running application with fictional data" loading="lazy"><figcaption>{html.escape(title)} · {e["availability"]} · {html.escape(e["version"])} · {e["platform"]} · {e["captured_at"][:10]}{context}</figcaption></figure>')
-        content = '<section class="wrap section" id="verified-gallery"><h2>Verified application screenshots</h2><p>Actual running application with isolated fictional data. <a href="screenshots/registry.json">Capture provenance</a></p>' + (''.join(cards) if cards else '<p>Verified captures pending. The interactive sample remains available as an illustrative preview.</p>') + '</section>'
+            path = html.escape(e['path'])
+            width, height = e['viewport']
+            cards.append(
+                f'<figure class="verified-capture"><a href="{path}">'
+                f'<img src="{path}" width="{width}" height="{height}" '
+                f'alt="Open {html.escape(title)} screenshot at full size" loading="lazy"></a>'
+                f'<figcaption><strong>{html.escape(title)}</strong> · {e["availability"]} · '
+                f'{e["captured_at"][:10]}{context}</figcaption></figure>'
+            )
+        gallery = '<div class="verified-gallery-grid">' + ''.join(cards) + '</div>' if cards else (
+            '<p>Verified captures pending. The interactive sample remains available as an illustrative preview.</p>'
+        )
+        content = ('<section class="wrap section" id="verified-gallery"><h2>Verified application screenshots</h2>'
+                   '<p>Captured in running apps with fictional data. Select a screenshot to view it at full size. '
+                   '<a href="screenshots/registry.json">Capture and build details</a></p>' + gallery + '</section>')
         replace_marked(root / f'{product}.html','<!-- verified-gallery:start -->','<!-- verified-gallery:end -->',content)
     preferred_views = {
         'home': 'desktop-today', 'together': 'calendar', 'kuche': 'meal-planner',
