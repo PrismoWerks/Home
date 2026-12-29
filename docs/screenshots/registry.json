@@ -244,28 +244,6 @@
       "sequence": 4
     },
     {
-      "product": "kids",
-      "product_name": "Prismo Kids",
-      "version": "4f01086",
-      "source_commit": "4f01086873c728a5967b2453fea3137c005b5bf8",
-      "source_commit_time": "2026-12-22T19:22:44-06:00",
-      "view": "treehouse",
-      "path": "screenshots/verified/kids/treehouse-d7c2f58e66664199.png",
-      "platform": "linux-web",
-      "viewport": [
-        1440,
-        1000
-      ],
-      "captured_at": "2026-12-23T02:49:10.590599+00:00",
-      "sha256": "d7c2f58e66664199d52308f8d7c99a7d9161616d8d61fafaf660eb32d2ea9ac6",
-      "pixel_sha256": "169e187c67e2d03183260bab59bcefba2eddf06de62431c4100147d8868aecff",
-      "fixture_version": "fictional-v1-dc25a8ebb712",
-      "validation": "passed",
-      "availability": "implemented",
-      "privacy_review": "approved",
-      "sequence": 2
-    },
-    {
       "product": "kuche",
       "product_name": "Prismo Küche",
       "version": "7d6540c",
@@ -290,24 +268,178 @@
     {
       "product": "prismocade",
       "product_name": "Prismocade",
-      "version": "4ad7c0b",
-      "source_commit": "4ad7c0b3573023d8895a62d466647b140f0c68d0",
-      "source_commit_time": "2026-12-22T15:12:09-06:00",
-      "view": "arcade-floor",
-      "path": "screenshots/verified/prismocade/arcade-floor-3e529a3ba2ff5fe1.png",
+      "version": "4e018a8",
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "view": "battlestation",
+      "path": "screenshots/verified/prismocade/battlestation-bf4fa23d4887a2ab.png",
       "platform": "linux-web",
       "viewport": [
         1440,
         1000
       ],
-      "captured_at": "2026-12-23T02:29:18.232266+00:00",
-      "sha256": "3e529a3ba2ff5fe15e2ba1a819b3afaca31a2d95a58b2bdd7cff93ac6737c102",
-      "pixel_sha256": "4f5b8aacf4b3935d7e149dc4129b41b357c2624c530fa8fa855a708f300b26f5",
-      "fixture_version": "fictional-v1",
+      "captured_at": "2026-12-29T04:49:11.919804+00:00",
+      "sha256": "bf4fa23d4887a2ab6cdba6ab3bf6c45f34f0dfb58d283dda820ad420a59bd315",
+      "pixel_sha256": "12ac15cce9819bb713de92c0567f0ead17c826db1eb8c01e352951eb18fd37ad",
+      "fixture_version": "clean-profile-v1",
       "validation": "passed",
       "availability": "implemented",
       "privacy_review": "approved",
-      "sequence": 1
+      "sequence": 2
+    },
+    {
+      "product": "prismocade",
+      "product_name": "Prismocade",
+      "version": "4e018a8",
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "view": "cabinet",
+      "path": "screenshots/verified/prismocade/cabinet-1ea89b0492b05bd1.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-29T04:49:20.035817+00:00",
+      "sha256": "1ea89b0492b05bd197b952b799e89d19dce1de353cb83e02a914a9669e38c33d",
+      "pixel_sha256": "a1983b4d5c6992914b76a89a69dcc66016c8c3d16c07e78f842be2a67e14d463",
+      "fixture_version": "clean-profile-v1",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 2
+    },
+    {
+      "product": "prismocade",
+      "product_name": "Prismocade",
+      "version": "4e018a8",
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "view": "foosball",
+      "path": "screenshots/verified/prismocade/foosball-12df7fe0449f260a.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-29T04:49:09.086799+00:00",
+      "sha256": "12df7fe0449f260aa0b24e2f33cf06e6822a112dc4e0d81b915e34e4b782d97e",
+      "pixel_sha256": "788e7a81d961aa4e5ba30662971052f41f290a70e92cdab3679516439601e223",
+      "fixture_version": "clean-profile-v1",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 2
+    },
+    {
+      "product": "prismocade",
+      "product_name": "Prismocade",
+      "version": "4e018a8",
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "view": "record-player",
+      "path": "screenshots/verified/prismocade/record-player-fb3011e2466cffb3.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-29T04:49:17.357812+00:00",
+      "sha256": "fb3011e2466cffb309f033b50836eba02b40134539b1c6d67719361e01166f02",
+      "pixel_sha256": "07807b94f21cd4178d7db817f1a045db606b5f917244d905b6c046024e60557d",
+      "fixture_version": "clean-profile-v1",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 2
+    },
+    {
+      "product": "prismocade",
+      "product_name": "Prismocade",
+      "version": "4e018a8",
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "view": "telephone",
+      "path": "screenshots/verified/prismocade/telephone-06b88cb66db8292c.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-29T04:49:25.686827+00:00",
+      "sha256": "06b88cb66db8292c5a9d191954b77f8bd80f4cfafe2cf16b80adcbfdf7409530",
+      "pixel_sha256": "5fb0c5962d38b066815042ca5b9b1468c1a90c500ea1d8a1437fa64431dc9aca",
+      "fixture_version": "clean-profile-v1",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 2
+    },
+    {
+      "product": "prismocade",
+      "product_name": "Prismocade",
+      "version": "4e018a8",
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "view": "television",
+      "path": "screenshots/verified/prismocade/television-2500ca39a0d93931.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-29T04:49:14.664808+00:00",
+      "sha256": "2500ca39a0d93931a193ac0a7fd06ab39970a5b0f2e8f0b3e73d5297ed2a3f43",
+      "pixel_sha256": "9f16160f05cfefed6d1054d686f27d137696c5915dbbfb2da6bb8e6c2532a43a",
+      "fixture_version": "clean-profile-v1",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 2
+    },
+    {
+      "product": "prismocade",
+      "product_name": "Prismocade",
+      "version": "4e018a8",
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "view": "theme",
+      "path": "screenshots/verified/prismocade/theme-b1af8d98913e7c2a.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-29T04:50:06.715922+00:00",
+      "sha256": "b1af8d98913e7c2a3fac96a64b33095e1b2bca9760e1379c3b837f185627e784",
+      "pixel_sha256": "7cbff2d9e89c4e55f2e06d861bd0addace556b609d35672d8a5b358cb10beb41",
+      "fixture_version": "clean-profile-v1",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 2
+    },
+    {
+      "product": "prismocade",
+      "product_name": "Prismocade",
+      "version": "4e018a8",
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "view": "workshop",
+      "path": "screenshots/verified/prismocade/workshop-79c4c70026d59019.png",
+      "platform": "linux-web",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "captured_at": "2026-12-29T04:49:06.580796+00:00",
+      "sha256": "79c4c70026d59019b2a929f52f3d02b7828206946032433506007a6f4786f061",
+      "pixel_sha256": "813891dcc298ed99eb70eb3f5ac9b923c0df217708007db76734f8341126b0f8",
+      "fixture_version": "clean-profile-v1",
+      "validation": "passed",
+      "availability": "implemented",
+      "privacy_review": "approved",
+      "sequence": 2
     },
     {
       "product": "together",
@@ -346,10 +478,10 @@
       "checked_at": "2026-12-23T03:50:08.031145+00:00"
     },
     "prismocade": {
-      "source_commit": "4ad7c0b3573023d8895a62d466647b140f0c68d0",
-      "source_commit_time": "2026-12-22T15:12:09-06:00",
-      "sequence": 1,
-      "checked_at": "2026-12-23T02:29:18.232266+00:00"
+      "source_commit": "4e018a8edf1ea13c62b1e0dcfb5891123d2f051a",
+      "source_commit_time": "2026-12-28T11:26:27-06:00",
+      "sequence": 2,
+      "checked_at": "2026-12-29T04:49:06.580796+00:00"
     },
     "together": {
       "source_commit": "dc25a8ebb7121cbc67e7cb9384479024943fab16",

@@ -13,7 +13,9 @@ The static product site introduces Home, Together, Küche, Prismo Kids, Prismoca
 | Prismocade | [Overview](prismocade.html) | [prismocade.png](screenshots/prismocade.png) |
 | Dollar Bills | [Overview](dollar-bills.html) | [dollar-bills.png](screenshots/dollar-bills.png) |
 
-All six images are 1200 × 780 PNG captures of the self-contained product demo. All records are fictional. The Kids treehouse illustration is the original generic room artwork from the Kids source project (`together/prismo_kids/treehouse.webp`); it contains no personalized buddies, child profiles or licensed media. The hotspots in the product preview only change the sample station description; they do not play media, pair a device, or store information.
+All six images are 1200 × 780 PNG captures of the self-contained product demo. All records are fictional. The Robot Clubhouse illustration is the generic room artwork without profiles or personalized characters. Its charging station opens the Robot Adventure walkthrough. The other stations show local examples.
+
+The Prismocade tour uses the workshop canvas and station screenshots from a clean profile with outbound browser requests blocked. The PC shows default store shortcuts. The website cannot launch games, play media or place calls. The workshop artwork includes a reduced view of [Idmental’s Shahed-136 rendering](https://commons.wikimedia.org/wiki/File:Shahed_136_rendering.png), cropped and resized under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Robot Adventure 3D
 
@@ -45,9 +47,15 @@ The earlier Pepperwick interface tour remains in `screenshots/overview.png` and 
 | Prismo Kids | teens-dashboard | 07f29d0 | [PNG](screenshots/verified/kids/teens-dashboard-fd68cf207d9dd6d4.png) |
 | Prismo Kids | teens-planning | 07f29d0 | [PNG](screenshots/verified/kids/teens-planning-2959af689344455d.png) |
 | Prismo Kids | teens-spring | 07f29d0 | [PNG](screenshots/verified/kids/teens-spring-cc8e3af2fdd34ee5.png) |
-| Prismo Kids | treehouse | 4f01086 | [PNG](screenshots/verified/kids/treehouse-d7c2f58e66664199.png) |
 | Prismo Küche | meal-planner | 7d6540c | [PNG](screenshots/verified/kuche/meal-planner-8653ce9108868f78.png) |
-| Prismocade | arcade-floor | 4ad7c0b | [PNG](screenshots/verified/prismocade/arcade-floor-3e529a3ba2ff5fe1.png) |
+| Prismocade | battlestation | 4e018a8 | [PNG](screenshots/verified/prismocade/battlestation-bf4fa23d4887a2ab.png) |
+| Prismocade | cabinet | 4e018a8 | [PNG](screenshots/verified/prismocade/cabinet-1ea89b0492b05bd1.png) |
+| Prismocade | foosball | 4e018a8 | [PNG](screenshots/verified/prismocade/foosball-12df7fe0449f260a.png) |
+| Prismocade | record-player | 4e018a8 | [PNG](screenshots/verified/prismocade/record-player-fb3011e2466cffb3.png) |
+| Prismocade | telephone | 4e018a8 | [PNG](screenshots/verified/prismocade/telephone-06b88cb66db8292c.png) |
+| Prismocade | television | 4e018a8 | [PNG](screenshots/verified/prismocade/television-2500ca39a0d93931.png) |
+| Prismocade | theme | 4e018a8 | [PNG](screenshots/verified/prismocade/theme-b1af8d98913e7c2a.png) |
+| Prismocade | workshop | 4e018a8 | [PNG](screenshots/verified/prismocade/workshop-79c4c70026d59019.png) |
 | Prismo Together | calendar | dc25a8e | [PNG](screenshots/verified/together/calendar-c77a48cd61713541.png) |
 <!-- verified-gallery:end -->
 
