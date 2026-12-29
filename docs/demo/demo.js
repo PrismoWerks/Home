@@ -68,13 +68,90 @@ function countGroceries() {
 }
 groceries.forEach(item => item.addEventListener('change', countGroceries));
 countGroceries();
+function choices(attribute, choose) {
+  const buttons = [...document.querySelectorAll('[data-' + attribute + ']')];
+  for (const button of buttons) {
+    button.onclick = () => {
+      for (const other of buttons) other.setAttribute('aria-pressed', String(other === button));
+      choose(button.dataset[attribute]);
+    };
+  }
+}
+
+choices('filter', source => {
+  const rows = document.querySelectorAll('[data-source]');
+  for (const row of rows) row.hidden = source !== 'all' && row.dataset.source !== source;
+  byId('visible-plans').textContent = [...rows].filter(row => !row.hidden).length;
+});
+
+const pack = byId('pack');
+const redeem = byId('redeem');
+function showRoutine(stage) {
+  const requested = stage === 'requested';
+  const approved = stage === 'approved';
+  pack.disabled = requested || approved;
+  redeem.disabled = !pack.checked;
+  redeem.hidden = approved;
+  redeem.textContent = requested ? 'Approve as parent' : 'Request reward';
+  byId('undo-reward').hidden = !pack.disabled;
+  byId('routine-status').textContent = pack.checked ? 'Backpack packed' : 'Backpack to pack';
+  byId('earned').textContent = approved ? 'Approved! Choose the family movie. 8 stars used.'
+    : requested ? '8 stars reserved. Waiting for a parent to approve.'
+    : (pack.checked ? 8 : 6) + ' of 8 stars to choose the family movie.';
+}
+pack.onchange = () => showRoutine('earning');
+redeem.onclick = () => showRoutine(pack.disabled ? 'approved' : 'requested');
+byId('undo-reward').onclick = () => { pack.checked = false; showRoutine('earning'); };
+
 let cooked = false;
-byId('cook').onclick = () => {
-  cooked = !cooked;
+let servings = 4;
+function showRecipe() {
+  const oil = servings / 2;
+  const pasta = servings * 3 + ' oz';
   byId('cook').textContent = cooked ? 'Undo cooking' : 'Mark pasta cooked';
-  byId('pantry').textContent = cooked ? '2 tbsp olive oil left after dinner.' : '4 tbsp olive oil on hand. Tonight’s pasta uses 2 tbsp.';
-  document.querySelector('[data-dinner]').textContent = cooked ? 'Cooked · four servings' : 'Dinner · four servings';
-  document.querySelectorAll('.cooked').forEach(node => node.hidden = !cooked);
+  byId('pantry').textContent = cooked ? (4 - oil) + ' tbsp olive oil left after dinner.'
+    : '4 tbsp olive oil on hand. Tonight’s pasta uses ' + oil + ' tbsp.';
+  byId('ingredient-size').textContent = pasta + ' pasta · ' + oil + (oil === 1 ? ' lemon' : ' lemons') + ' · ' + oil + ' tbsp olive oil';
+  byId('lemon-count').textContent = oil;
+  byId('pasta-size').textContent = pasta;
+  document.querySelector('[data-dinner]').textContent = (cooked ? 'Cooked' : 'Dinner') + ' · ' + servings + ' servings';
+  document.querySelector('[data-portions]').textContent = servings;
+  for (const button of document.querySelectorAll('[data-serves]')) button.disabled = cooked;
+  for (const node of document.querySelectorAll('.cooked')) node.hidden = !cooked;
+}
+choices('serves', value => { servings = Number(value); showRecipe(); });
+byId('cook').onclick = () => { cooked = !cooked; showRecipe(); };
+showRecipe();
+
+const cashFlow = {
+  spending: [['Mortgage payment', '−$1,350'], ['Groceries', '−$173'], ['Restaurant', '−$87'], ['Internet', '−$65'], ['Fuel', '−$54']],
+  income: [['First paycheck', '+$4,800'], ['Second paycheck', '+$4,800']],
+  transfer: [['Checking to savings', '$500']]
+};
+function showFlow(group) {
+  const host = byId('transactions');
+  host.replaceChildren();
+  for (const [title, amount] of cashFlow[group]) {
+    const row = document.createElement('div');
+    row.className = 'mini';
+    const value = document.createElement('b');
+    value.textContent = amount;
+    row.append(title, value);
+    host.append(row);
+  }
+  if (group === 'transfer') {
+    const note = document.createElement('p');
+    note.textContent = 'Money moved between accounts. Income and spending stay the same.';
+    host.append(note);
+  }
+}
+choices('flow', showFlow);
+showFlow('spending');
+byId('food-limit').oninput = event => {
+  const limit = Number(event.target.value);
+  const left = limit - 260;
+  byId('limit-value').textContent = '$' + limit;
+  byId('food-left').textContent = '$' + Math.abs(left) + (left < 0 ? ' over budget' : ' left') + ' after $260 in spending.';
 };
 
 const parts = ['start', 'body', 'head', 'arms', 'legs'];
