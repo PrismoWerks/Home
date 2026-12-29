@@ -1,3 +1,5 @@
+<img src="docs/assets/prismo.svg" width="72" alt="PrismoWerks">
+
 # Prismo Home
 
 Home brings PrismoWerks apps into one desktop window. It gives you a simple starting page, lets you open the parts you use, and shows where each piece of information came from and when it last updated.
