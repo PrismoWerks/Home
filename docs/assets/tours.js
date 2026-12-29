@@ -3,6 +3,7 @@ for (const tour of document.querySelectorAll('.tour')) {
   const photos = [...tour.querySelectorAll('.photo')];
   if (!photos.length) continue;
   let selected = 0;
+  let stageLink = null;
   const dialog = document.createElement('dialog');
   dialog.setAttribute('aria-label', tour.getAttribute('aria-label'));
   dialog.innerHTML = '<img alt=""><div class="controls"><button aria-label="Previous image">←</button><span aria-live="polite"></span><button aria-label="Next image">→</button><button aria-label="Close" autofocus>×</button></div>';
@@ -32,9 +33,44 @@ for (const tour of document.querySelectorAll('.tour')) {
     return button;
   });
 
+  // Reuse the current approved images beside each stage description.
+  if (tour.closest('.intro')) {
+    for (const heading of document.querySelectorAll('[data-stage]')) {
+      const index = photos.findIndex(item => item.dataset.label === heading.dataset.stage);
+      if (index < 0) continue;
+      const link = photos[index].cloneNode(true);
+      link.className = 'stage-photo';
+      link.removeAttribute('hidden');
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || !dialog.showModal) return;
+        event.preventDefault();
+        stageLink = link;
+        dialog.showModal();
+        show(index);
+      });
+      heading.before(link);
+    }
+  }
+
+  // The written walkthrough and image controls share one selection.
+  const steps = Array.from(tour.closest('.example')?.querySelectorAll('.steps strong') || []);
+  const choices = steps.map((heading, index) => {
+    const choice = document.createElement('button');
+    choice.textContent = heading.textContent;
+    choice.addEventListener('click', () => {
+      show(index);
+      if (window.matchMedia('(max-width: 900px)').matches && tour.getBoundingClientRect().top < 0) {
+        tour.scrollIntoView({block:'start'});
+      }
+    });
+    heading.replaceWith(choice);
+    return choice;
+  });
+
   function show(index) {
     selected = (index + photos.length) % photos.length;
     const current = photos[selected];
+    choices.forEach((step, i) => step.setAttribute('aria-pressed', String(i === selected)));
     photos.forEach((photo, i) => {
       photo.hidden = i !== selected;
       buttons[i].setAttribute('aria-pressed', String(i === selected));
@@ -57,7 +93,13 @@ for (const tour of document.querySelectorAll('.tour')) {
   else back.hidden = next.hidden = true;
   close.onclick = () => dialog.close();
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog.addEventListener('close', () => photos[selected].focus({preventScroll:true}));
+  dialog.addEventListener('close', () => {
+    // A delayed close event must not steal focus from a newly selected control.
+    if (!dialog.open && document.activeElement === document.body) {
+      (stageLink || photos[selected]).focus({preventScroll:true});
+    }
+    stageLink = null;
+  });
   for (const surface of [tour, dialog]) {
     surface.addEventListener('keydown', event => {
       if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;

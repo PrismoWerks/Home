@@ -108,3 +108,60 @@ footer span:not(.brand span) { margin-right:auto }
   footer { align-items:flex-start; gap:15px }
   footer span:not(.brand span) { flex-basis:100% }
 }
+
+/* Written examples share their selected step with the image viewer. */
+.example,.lab,.questions {
+  display:grid; grid-template-columns:minmax(0, .95fr) minmax(0, 1.25fr);
+  align-items:center; gap:clamp(24px,4vw,64px);
+}
+.example { margin-top:32px }
+.steps { margin:0; list-style:none; padding:0; counter-reset:step }
+.steps li { counter-increment:step; position:relative; padding:15px 0 18px 50px; border-top:1px solid var(--prismo-line) }
+.steps li::before {
+  content:counter(step); display:grid; place-items:center; position:absolute; inset:17px auto auto 0;
+  height:32px; width:32px; border-radius:50%; color:var(--accent); border:1px solid var(--prismo-line);
+}
+.steps button,.steps strong {
+  display:block; padding:4px 0 8px; min-height:40px; text-align:left; border:0;
+  font-size:1.14rem; line-height:1.25; font-weight:700; background:transparent;
+}
+.steps button::after { content:''; position:absolute; inset:0 }
+.steps li:has([aria-pressed=true])::before { background:var(--accent); color:var(--prismo-bg) }
+.steps button:is(:hover,[aria-pressed=true]),summary:hover { color:var(--accent) }
+.steps p { font-size:.97rem }
+.guide .photo img { aspect-ratio:1200/780 }
+.guide .strip { display:none }
+.questions { align-items:start }
+details { border-top:1px solid var(--prismo-line) }
+details:last-child { border-bottom:1px solid var(--prismo-line) }
+summary { list-style:none; cursor:pointer; padding:18px 0; display:flex; justify-content:space-between; gap:16px; font-weight:650 }
+summary::-webkit-details-marker { display:none }
+summary::after { content:'+'; color:var(--accent); font-size:1.35rem; line-height:1.1 }
+details[open] summary::after { content:'−' }
+details p { padding:0 24px 20px 0 }
+.lab h2+p { margin-top:20px }
+.experiment { padding:clamp(18px,3vw,38px); background:#10191ff2; border:1px solid #354b59; border-radius:18px }
+.experiment label { display:flex; justify-content:space-between; font-weight:700 }
+.experiment output { color:var(--accent) }
+.experiment input { width:100%; min-height:44px; cursor:pointer; accent-color:var(--accent); margin:6px 0 }
+.experiment p { font-size:.88rem; margin-top:18px }
+#times>div { display:grid; grid-template-columns:3.6em 1fr 4em; gap:10px; align-items:center; margin-top:12px }
+#times span { text-align:right; font-variant-numeric:tabular-nums }
+meter { width:100%; height:22px }
+meter::-webkit-meter-optimum-value { background:var(--prismo-blue) }
+meter::-moz-meter-bar { background:var(--prismo-blue) }
+@media(max-width:900px) {
+  .example,.lab,.questions { grid-template-columns:1fr }
+  .example .tour { order:-1 }
+  .example { gap:8px }
+  .steps li { padding:10px 0 14px 42px }
+  .steps li::before { inset:11px auto auto 0 }
+}
+.stage-photo { display:block; cursor:zoom-in; margin-bottom:20px; border-radius:12px; border:1px solid var(--prismo-line) }
+.stage-photo img { border-radius:inherit; width:100% }
+.stage-photo:hover { border-color:var(--accent) }
+.section:not(#modules) { background:linear-gradient(90deg,transparent,#080b0d66) }
+@media(max-width:900px) {
+  .steps button[aria-pressed=false] + p { display:none }
+  .steps li:has([aria-pressed=false]) { padding-block:8px }
+}
