@@ -17,6 +17,10 @@ All six images are 1200 × 780 PNG captures of the self-contained product demo. 
 
 The Prismocade tour uses the workshop canvas and station screenshots from a clean profile with outbound browser requests blocked. The PC shows default store shortcuts. The website cannot launch games, play media or place calls. The workshop artwork includes a reduced view of [Idmental’s Shahed-136 rendering](https://commons.wikimedia.org/wiki/File:Shahed_136_rendering.png), cropped and resized under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+## Current app tours
+
+The product pages use reviewed illustrations in `screenshots/apps`. Home uses the desktop interface with fictional records and a sample feed for Full calendar. Together uses its fictional family database, Küche uses a fresh planner and its sample catalog, and Dollar Bills runs in temporary demo mode. The interactive examples are separate from these app screenshots. The build registry below retains historical captures for documentation. For Home, Together and Küche, the generator substitutes the current illustrations for three superseded captures. New reviewed lead captures can still update the homepage and app galleries.
+
 ## Robot Adventure 3D
 
 The Robot Adventure tour uses unmodified browser screenshots from a standalone game session with a fresh profile, no network access and no household records. The parts sequence starts on the workbench. The workshop, neighborhood and sailing images show the customization screen and the built-in neighborhood and sailing practice scenes. These are product illustrations outside the automated registry. Only the images ship with the tour. The game, account access and shared saves stay in Kids.

@@ -179,11 +179,27 @@ def photo(entry, label, eager=False):
             f'<img src="{path}" width="{width}" height="{height}" alt="{alt}"{loading}></a>')
 
 
+# Current product illustrations supersede these specific older screenshots.
+# Keep the original receipts unchanged. The next reviewed capture of each view
+# takes over both lead slots automatically when its content hash changes.
+CURRENT_ILLUSTRATIONS = {
+    'desktop-today-933c8bbcd098a761.png': ('home.png', 'Today'),
+    'calendar-c77a48cd61713541.png': ('together.png', 'Family calendar'),
+    'meal-planner-8653ce9108868f78.png': ('k-recipes.png', 'Recipes'),
+}
+
+
 def render(root, registry):
     rows = registry['entries']
     index = root / 'index.html'
     for product, views in VIEWS.items():
         entries = {e['view']: e for e in rows if e['product'] == product}
+        views = views.copy()
+        for view, entry in entries.items():
+            replacement = CURRENT_ILLUSTRATIONS.get(Path(entry['path']).name)
+            if replacement:
+                filename, views[view] = replacement
+                entries[view] = dict(entry, path='screenshots/apps/' + filename, viewport=(1440, 1000))
         pictures = [photo(entries[view], label, eager=i == 0)
                     for i, (view, label) in enumerate(views.items()) if view in entries]
         hero = '\n'.join(pictures)

@@ -4,10 +4,34 @@ from pathlib import Path
 import tempfile
 import unittest
 from PIL import Image
-from registry import load_registry, merge, pixels, PRODUCTS
+from registry import load_registry, merge, pixels, PRODUCTS, render
 
 
 class RegistryTest(unittest.TestCase):
+    def test_new_capture_replaces_curated_lead_without_changing_receipt(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp) / 'docs'
+            root.mkdir()
+            (root / 'README.md').write_text('Gallery')
+            (root.parent / 'README.md').write_text('Products')
+            pages = {'index.html': 'kuche-preview', 'kuche.html': 'kuche-hero'}
+            for path, marker in pages.items():
+                (root / path).write_text(f'<!-- {marker}:start -->\n<!-- {marker}:end -->')
+            old = 'screenshots/verified/kuche/meal-planner-8653ce9108868f78.png'
+            entry = dict(product='kuche', view='meal-planner', path=old, viewport=(1440, 1000),
+                         product_name=PRODUCTS['kuche'], availability='implemented',
+                         version='1.0', captured_at='2026-12-22T17:00:00Z')
+            render(root, {'entries': [entry]})
+            self.assertEqual(entry['path'], old)
+            self.assertIn(old, (root / 'README.md').read_text())
+            for page in pages:
+                self.assertIn('screenshots/apps/k-recipes.png', (root / page).read_text())
+            new = old.replace('8653ce9108868f78', 'a' * 16)
+            render(root, {'entries': [dict(entry, path=new)]})
+            for page in pages:
+                self.assertIn(new, (root / page).read_text())
+                self.assertNotIn('k-recipes.png', (root / page).read_text())
+
     def test_preserves_capture_on_failure_and_rejects_stale_build(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp)/'docs';root.mkdir()
