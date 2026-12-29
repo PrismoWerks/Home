@@ -42,7 +42,7 @@ Home brings Today, Ask Prismo, Music and the desktop dock together. Now Playing 
 | Together | Shared family plans, schedules and communication | [Repository](https://github.com/PrismoWerks/Together) · [Preview](https://prismowerks.com/together.html) |
 | Küche | Recipes, meal planning and groceries | [Repository](https://github.com/PrismoWerks/Kuche) · [Preview](https://prismowerks.com/kuche.html) |
 | Prismo Kids | Robot Adventure 3D, stories, games and creative play | [Repository](https://github.com/PrismoWerks/Kids) · [Preview](https://prismowerks.com/kids.html) |
-| Prismocade | Retro arcade, games and entertainment | [Repository](https://github.com/PrismoWerks/Prismocade) · [Preview](https://prismowerks.com/prismocade.html) |
+| Prismocade | Workshop, PC games, retro arcade and tabletop play | [Repository](https://github.com/PrismoWerks/Prismocade) · [Preview](https://prismowerks.com/prismocade.html) |
 | Dollar Bills | Bank accounts, spending, credit, investments and retirement monitoring via its dedicated dock entry | [Repository](https://github.com/PrismoWerks/Dollar-Bills) · [Preview](https://prismowerks.com/dollar-bills.html) |
 
 ### Ecosystem previews
@@ -53,7 +53,7 @@ These fictional illustrative previews supplement the interface tour above, rathe
 | --- | --- |
 | [![Together fictional calendar](docs/screenshots/together.png)](https://prismowerks.com/together.html) | [![Küche fictional meal plan](docs/screenshots/kuche.png)](https://prismowerks.com/kuche.html) |
 | **Prismo Kids** | **Prismocade** |
-| [![Kids illustrated treehouse with sample stations](docs/screenshots/kids.png)](https://github.com/PrismoWerks/Kids) | [![Prismocade illustrative lounge](docs/screenshots/prismocade.png)](https://prismowerks.com/prismocade.html) |
+| [![Robot Clubhouse with sample stations](docs/screenshots/kids.png)](https://github.com/PrismoWerks/Kids) | [![Interactive Prismocade workshop tour](docs/screenshots/prismocade.png)](https://prismowerks.com/prismocade.html) |
 
 Prismo Kids is a distinct child-facing experience being developed through Together, with paired profiles and parent-managed room and catalog permissions. In [Robot Adventure 3D](https://prismowerks.com/kids.html#robot-adventure), children assemble a robot, build a home and explore islands together. See the [Kids repository](https://github.com/PrismoWerks/Kids) for development status. [Preview documentation](docs/README.md) explains how to reproduce the six product website captures.
 
@@ -83,8 +83,14 @@ Explore [Home, Together, Küche, Prismo Kids, Prismocade and Dollar Bills](https
 | Prismo Kids | teens-dashboard | 07f29d0 | [PNG](docs/screenshots/verified/kids/teens-dashboard-fd68cf207d9dd6d4.png) |
 | Prismo Kids | teens-planning | 07f29d0 | [PNG](docs/screenshots/verified/kids/teens-planning-2959af689344455d.png) |
 | Prismo Kids | teens-spring | 07f29d0 | [PNG](docs/screenshots/verified/kids/teens-spring-cc8e3af2fdd34ee5.png) |
-| Prismo Kids | treehouse | 4f01086 | [PNG](docs/screenshots/verified/kids/treehouse-d7c2f58e66664199.png) |
 | Prismo Küche | meal-planner | 7d6540c | [PNG](docs/screenshots/verified/kuche/meal-planner-8653ce9108868f78.png) |
-| Prismocade | arcade-floor | 4ad7c0b | [PNG](docs/screenshots/verified/prismocade/arcade-floor-3e529a3ba2ff5fe1.png) |
+| Prismocade | battlestation | 4e018a8 | [PNG](docs/screenshots/verified/prismocade/battlestation-bf4fa23d4887a2ab.png) |
+| Prismocade | cabinet | 4e018a8 | [PNG](docs/screenshots/verified/prismocade/cabinet-1ea89b0492b05bd1.png) |
+| Prismocade | foosball | 4e018a8 | [PNG](docs/screenshots/verified/prismocade/foosball-12df7fe0449f260a.png) |
+| Prismocade | record-player | 4e018a8 | [PNG](docs/screenshots/verified/prismocade/record-player-fb3011e2466cffb3.png) |
+| Prismocade | telephone | 4e018a8 | [PNG](docs/screenshots/verified/prismocade/telephone-06b88cb66db8292c.png) |
+| Prismocade | television | 4e018a8 | [PNG](docs/screenshots/verified/prismocade/television-2500ca39a0d93931.png) |
+| Prismocade | theme | 4e018a8 | [PNG](docs/screenshots/verified/prismocade/theme-b1af8d98913e7c2a.png) |
+| Prismocade | workshop | 4e018a8 | [PNG](docs/screenshots/verified/prismocade/workshop-79c4c70026d59019.png) |
 | Prismo Together | calendar | dc25a8e | [PNG](docs/screenshots/verified/together/calendar-c77a48cd61713541.png) |
 <!-- verified-gallery:end -->

@@ -49,9 +49,3 @@ implemented · 07f29d0 · 2026-12-23
 ![teens-spring](../screenshots/verified/kids/teens-spring-cc8e3af2fdd34ee5.png)
 
 implemented · 07f29d0 · 2026-12-23
-
-## Treehouse
-
-![treehouse](../screenshots/verified/kids/treehouse-d7c2f58e66664199.png)
-
-implemented · 4f01086 · 2026-12-23

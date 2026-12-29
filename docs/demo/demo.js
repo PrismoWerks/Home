@@ -15,11 +15,14 @@ function showPage() {
   }
 }
 const stationPreviews = {
-  games: ['Games', 'Discover original browser games and approved classic cabinets on a compatible Family TV.', ['Star Catch', 'Ocean Match', 'Classic arcade']],
+  games: ['Games', 'Catch falling stars, find a matching pair of sea creatures or take your robot out for an adventure.', ['Star Catch', 'Ocean Match', 'Robot Adventure 3D']],
+  computer: ['Computer games', 'Look through the computer games your family has approved, then choose All games to return to the arcade.', ['Adventures', 'All games']],
+  phone: ['Family Phone', 'Use a paired personal device to call or message approved family members. Family Phone stays off the shared TV.', ['Calls', 'Messages', 'Shared family messages']],
+  pbs: ['PBS KIDS', 'Choose an educational game or settle in for a video when this station is enabled.', ['Live TV', 'Games', 'Videos']],
   movies: ['TV & movies', 'Browse parent-approved cartoons, films and supported educational media.', ['Cartoons', 'Movies', 'Educational video']],
-  music: ['Music', 'Find approved music and dance along to the treehouse jukebox.', ['Music shelf', 'Original beats']],
-  books: ['Books', 'Open a picture book, turn the pages and return to your place later.', ['Illustrated books', 'Continue reading']],
-  missions: ['Missions', 'Build, draw, solve puzzles and discover new things through original learning activities.', ['Ocean Match', 'Treehouse builder', 'Toy-car track']]
+  music: ['Music', 'Find approved music and dance along to the clubhouse jukebox.', ['Music shelf', 'Original beats']],
+  books: ['Learning & books', 'Open a picture book and turn the pages together. On supported setups, visit the GCompris Learning Center for more activities.', ['Picture books', 'Continue reading', 'Learning Center']],
+  missions: ['Missions', 'Build, draw, solve puzzles and discover new things through original learning activities.', ['Ocean Match', 'Junior Programmer', 'Toy-car track']]
 };
 for (const button of document.querySelectorAll('[data-station]')) {
   button.addEventListener('click', () => {
@@ -105,15 +108,25 @@ for (const button of byId('places').children) {
   };
 }
 robotStep();
-const cabinetNotes = [
-  'Alley Circuit · Race a friend side by side to the finish line.',
-  'Rooftop Run · Time your jumps to get from roof to roof.',
-  'Classic Arcade · Search your installed games and select a cabinet to launch it in Prismocade.'
-];
-const cabinets = document.querySelectorAll('.game');
-cabinets.forEach((button, i) => {
-  button.onclick = () => {
-    byId('game-info').textContent = cabinetNotes[i];
-    cabinets.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+const stations = [...document.querySelectorAll('[data-view-id]')];
+const stationImage = byId('station-image');
+const roomDescription = stationImage.alt;
+function visitStation(button) {
+  const room = button.dataset.viewId === 'workshop';
+  const name = button.textContent;
+  stationImage.src = button.dataset.image;
+  stationImage.alt = room ? roomDescription : 'Prismocade · ' + name;
+  byId('full-station').href = stationImage.src;
+  byId('workshop-spots').hidden = !room;
+  byId('arcade-title').textContent = name;
+  byId('game-info').textContent = button.dataset.note;
+  for (const item of stations) item.setAttribute('aria-pressed', String(item === button));
+}
+for (const button of stations) button.onclick = () => visitStation(button);
+for (const spot of document.querySelectorAll('[data-spot]')) {
+  spot.onclick = () => {
+    const button = stations.find(item => item.dataset.viewId === spot.dataset.spot);
+    visitStation(button);
+    button.focus({preventScroll:true});
   };
-});
+}

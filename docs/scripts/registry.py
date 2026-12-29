@@ -12,7 +12,10 @@ import shutil
 from PIL import Image
 
 PRODUCTS = {'home': 'Prismo Home', 'together': 'Prismo Together', 'kuche': 'Prismo Küche', 'kids': 'Prismo Kids', 'prismocade': 'Prismocade'}
-RETIRED_KIDS_VIEWS = {'engineering', 'free-build', 'robot-lab', 'kids-dashboard'}
+RETIRED_VIEWS = {
+    'kids': {'engineering', 'free-build', 'robot-lab', 'kids-dashboard', 'treehouse'},
+    'prismocade': {'arcade-floor'},
+}
 ID = re.compile(r'^[a-z][a-z0-9-]{0,63}$')
 SHA = re.compile(r'^[a-f0-9]{40}$')
 DIGEST = re.compile(r'^[a-f0-9]{64}$')
@@ -107,8 +110,8 @@ def merge(root, bundle):
         require(new['sequence'] >= previous['sequence'], 'Older capture run cannot replace newer captures')
         require(new['source_commit_time'] != previous['source_commit_time'] or new['source_commit'] == previous['source_commit'], 'Ambiguous source ordering; review required')
     for entry, source in checked:
-        # Older capture jobs may bundle retired scenes with current Kids views.
-        if product == 'kids' and entry['view'] in RETIRED_KIDS_VIEWS:
+        # Older capture jobs may bundle retired scenes with current views.
+        if entry['view'] in RETIRED_VIEWS.get(product, ()):
             continue
         key = entry['product'], entry['view']
         old = current.get(key)
@@ -149,11 +152,20 @@ VIEWS = {
     'together': {'calendar': 'Family calendar'},
     'kuche': {'meal-planner': 'Weekly menu'},
     'kids': {
-        'treehouse': 'Treehouse', 'teens-dashboard': 'Teens', 'teens-planning': 'Study plans',
+        'clubhouse': 'Robot Clubhouse', 'teens-dashboard': 'Teens', 'teens-planning': 'Study plans',
         'teens-spring': 'Spring', 'adulting-dashboard': 'Adulting', 'adulting-planning': 'Household plans',
         'adulting-autumn': 'Autumn', 'adulting-summer': 'Summer', 'adulting-transition': 'Moving to Home',
     },
-    'prismocade': {'arcade-floor': 'Arcade floor'},
+    'prismocade': {
+        'workshop': 'Workshop',
+        'battlestation': 'PC Battlestation',
+        'foosball': 'Tabletop foosball',
+        'cabinet': 'Arcade cabinet',
+        'record-player': 'Record player',
+        'television': 'TV lounge',
+        'telephone': 'Phone booth',
+        'theme': 'Room editor',
+    },
 }
 
 
@@ -177,6 +189,11 @@ def render(root, registry):
         hero = '\n'.join(pictures)
         lead = next(iter(views))
         preview = photo(entries[lead], PRODUCTS[product], eager=product == 'home') if lead in entries else ''
+        if product == 'kids' and lead not in entries:
+            # Use the room artwork until a reviewed capture replaces it.
+            room = dict(path='assets/robot-clubhouse.webp', viewport=(1672, 940), product_name=PRODUCTS[product])
+            hero = (photo(room, views[lead], eager=True) + '\n' + hero).rstrip()
+            preview = photo(room, PRODUCTS[product])
         for page, marker, content in ((index, f'{product}-preview', preview),
                                       (root / f'{product}.html', f'{product}-hero', hero)):
             if page.exists() and f'<!-- {marker}:start -->' in page.read_text():
