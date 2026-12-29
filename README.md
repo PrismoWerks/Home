@@ -41,7 +41,7 @@ Home brings Today, Ask Prismo, Music and the desktop dock together. Now Playing 
 | Home | Daily starting point and module navigation | [Website](https://prismowerks.com/home.html) |
 | Together | Shared family plans, schedules and communication | [Repository](https://github.com/PrismoWerks/Together) · [Preview](https://prismowerks.com/together.html) |
 | Küche | Recipes, meal planning and groceries | [Repository](https://github.com/PrismoWerks/Kuche) · [Preview](https://prismowerks.com/kuche.html) |
-| Prismo Kids | Parent-managed illustrated treehouse, creative play and STEM learning (Inventor City prototype) | [Repository](https://github.com/PrismoWerks/Kids) · [Preview](https://prismowerks.com/kids.html) |
+| Prismo Kids | Robot Adventure 3D, stories, games and creative play | [Repository](https://github.com/PrismoWerks/Kids) · [Preview](https://prismowerks.com/kids.html) |
 | Prismocade | Retro arcade, games and entertainment | [Repository](https://github.com/PrismoWerks/Prismocade) · [Preview](https://prismowerks.com/prismocade.html) |
 | Dollar Bills | Bank accounts, spending, credit, investments and retirement monitoring via its dedicated dock entry | [Repository](https://github.com/PrismoWerks/Dollar-Bills) · [Preview](https://prismowerks.com/dollar-bills.html) |
 
@@ -55,7 +55,7 @@ These fictional illustrative previews supplement the interface tour above, rathe
 | **Prismo Kids** | **Prismocade** |
 | [![Kids illustrated treehouse with sample stations](docs/screenshots/kids.png)](https://github.com/PrismoWerks/Kids) | [![Prismocade illustrative lounge](docs/screenshots/prismocade.png)](https://prismowerks.com/prismocade.html) |
 
-Prismo Kids is a distinct child-facing experience being developed through Together, with paired profiles and parent-managed room and catalog permissions. Explore the [Inventor City gallery](https://prismowerks.com/kids.html#inventor-city) for isolated prototype screenshots of town construction, robot customization and cooking. See the [Kids repository](https://github.com/PrismoWerks/Kids) for development status. [Preview documentation](docs/README.md) explains how to reproduce the six product website captures.
+Prismo Kids is a distinct child-facing experience being developed through Together, with paired profiles and parent-managed room and catalog permissions. In [Robot Adventure 3D](https://prismowerks.com/kids.html#robot-adventure), children assemble a robot, build a home and explore islands together. See the [Kids repository](https://github.com/PrismoWerks/Kids) for development status. [Preview documentation](docs/README.md) explains how to reproduce the six product website captures.
 
 ## How-to guides
 
@@ -80,10 +80,6 @@ Explore [Home, Together, Küche, Prismo Kids, Prismocade and Dollar Bills](https
 | Prismo Kids | adulting-planning | 07f29d0 | [PNG](docs/screenshots/verified/kids/adulting-planning-8d79ba33bd864e82.png) |
 | Prismo Kids | adulting-summer | 07f29d0 | [PNG](docs/screenshots/verified/kids/adulting-summer-98114c657e301f1c.png) |
 | Prismo Kids | adulting-transition | 07f29d0 | [PNG](docs/screenshots/verified/kids/adulting-transition-b7755d95c38762c9.png) |
-| Prismo Kids | engineering | 4f01086 | [PNG](docs/screenshots/verified/kids/engineering-d5ea14af77623a2d.png) |
-| Prismo Kids | free-build | 4f01086 | [PNG](docs/screenshots/verified/kids/free-build-a6464906a3755581.png) |
-| Prismo Kids | kids-dashboard | d2d825c | [PNG](docs/screenshots/verified/kids/kids-dashboard-267e051ede3b6955.png) |
-| Prismo Kids | robot-lab | 4f01086 | [PNG](docs/screenshots/verified/kids/robot-lab-a19ca5d6647ddfa7.png) |
 | Prismo Kids | teens-dashboard | 07f29d0 | [PNG](docs/screenshots/verified/kids/teens-dashboard-fd68cf207d9dd6d4.png) |
 | Prismo Kids | teens-planning | 07f29d0 | [PNG](docs/screenshots/verified/kids/teens-planning-2959af689344455d.png) |
 | Prismo Kids | teens-spring | 07f29d0 | [PNG](docs/screenshots/verified/kids/teens-spring-cc8e3af2fdd34ee5.png) |

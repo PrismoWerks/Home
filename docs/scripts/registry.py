@@ -12,6 +12,7 @@ import shutil
 from PIL import Image
 
 PRODUCTS = {'home': 'Prismo Home', 'together': 'Prismo Together', 'kuche': 'Prismo Küche', 'kids': 'Prismo Kids', 'prismocade': 'Prismocade'}
+RETIRED_KIDS_VIEWS = {'engineering', 'free-build', 'robot-lab', 'kids-dashboard'}
 ID = re.compile(r'^[a-z][a-z0-9-]{0,63}$')
 SHA = re.compile(r'^[a-f0-9]{40}$')
 DIGEST = re.compile(r'^[a-f0-9]{64}$')
@@ -106,6 +107,9 @@ def merge(root, bundle):
         require(new['sequence'] >= previous['sequence'], 'Older capture run cannot replace newer captures')
         require(new['source_commit_time'] != previous['source_commit_time'] or new['source_commit'] == previous['source_commit'], 'Ambiguous source ordering; review required')
     for entry, source in checked:
+        # Older capture jobs may bundle retired scenes with current Kids views.
+        if product == 'kids' and entry['view'] in RETIRED_KIDS_VIEWS:
+            continue
         key = entry['product'], entry['view']
         old = current.get(key)
         if old and old['pixel_sha256'] == entry['pixel_sha256'] and old['availability'] == entry['availability']:
@@ -138,58 +142,43 @@ def replace_marked(path, start, end, contents):
     path.write_text(source)
 
 
+# Product photography is separate from the build and review records below.
+# A new technical capture should only appear on the site once it has a useful label.
+VIEWS = {
+    'home': {'desktop-today': 'Today', 'growth-dashboard': 'My plans', 'growth-import-review': 'Bring plans into Home'},
+    'together': {'calendar': 'Family calendar'},
+    'kuche': {'meal-planner': 'Weekly menu'},
+    'kids': {
+        'treehouse': 'Treehouse', 'teens-dashboard': 'Teens', 'teens-planning': 'Study plans',
+        'teens-spring': 'Spring', 'adulting-dashboard': 'Adulting', 'adulting-planning': 'Household plans',
+        'adulting-autumn': 'Autumn', 'adulting-summer': 'Summer', 'adulting-transition': 'Moving to Home',
+    },
+    'prismocade': {'arcade-floor': 'Arcade floor'},
+}
+
+
+def photo(entry, label, eager=False):
+    path = html.escape(entry['path'])
+    width, height = entry['viewport']
+    name = html.escape(label)
+    alt = html.escape(label if label == entry['product_name'] else f"{entry['product_name']} · {label}")
+    loading = '' if eager else ' loading="lazy"'
+    return (f'<a class="photo" href="{path}" data-label="{name}">'
+            f'<img src="{path}" width="{width}" height="{height}" alt="{alt}"{loading}></a>')
+
+
 def render(root, registry):
     rows = registry['entries']
-    for product in PRODUCTS:
-        entries = [entry for entry in rows if entry['product'] == product]
-        cards = []
-        for e in entries:
-            title = e['view'].replace('-', ' ').title()
-            context = ' · Offline fixture; live accounts disconnected' if e['fixture_version']=='fictional-v2-home-offline' else ''
-            path = html.escape(e['path'])
-            width, height = e['viewport']
-            cards.append(
-                f'<figure class="verified-capture"><a href="{path}">'
-                f'<img src="{path}" width="{width}" height="{height}" '
-                f'alt="Open {html.escape(title)} screenshot at full size" loading="lazy"></a>'
-                f'<figcaption><strong>{html.escape(title)}</strong> · {e["availability"]} · '
-                f'{e["captured_at"][:10]}{context}</figcaption></figure>'
-            )
-        gallery = '<div class="verified-gallery-grid">' + ''.join(cards) + '</div>' if cards else (
-            '<p>Verified captures pending. The interactive sample remains available as an illustrative preview.</p>'
-        )
-        content = ('<section class="wrap section" id="verified-gallery"><h2>Verified application screenshots</h2>'
-                   '<p>Captured in running apps with fictional data. Select a screenshot to view it at full size. '
-                   '<a href="screenshots/registry.json">Capture and build details</a></p>' + gallery + '</section>')
-        replace_marked(root / f'{product}.html','<!-- verified-gallery:start -->','<!-- verified-gallery:end -->',content)
-    preferred_views = {
-        'home': 'desktop-today', 'together': 'calendar', 'kuche': 'meal-planner',
-        'kids': 'treehouse', 'prismocade': 'arcade-floor',
-    }
     index = root / 'index.html'
-    for product, view in preferred_views.items():
-        entries = [entry for entry in rows if entry['product'] == product]
-        lead = next((entry for entry in entries if entry['view'] == view), entries[0] if entries else None)
-        if lead:
-            width, height = lead['viewport']
-            title = html.escape(lead['view'].replace('-', ' ').title())
-            path = html.escape(lead['path'])
-            name = html.escape(PRODUCTS[product])
-            alt = f'{name} · {title} running application with fictional data'
-            preview = f'<img loading="lazy" src="{path}" width="{width}" height="{height}" alt="{alt}">'
-            caption = 'Actual running application with isolated fictional data.'
-            if lead['fixture_version'] == 'fictional-v2-home-offline':
-                caption += ' Live accounts are disconnected.'
-            hero = (f'<figure style="margin:0"><div class="shot-frame"><div class="screen-top"><span>{name} · {title}</span></div>'
-                    f'<a href="{path}"><img src="{path}" width="{width}" height="{height}" alt="{alt}"></a></div>'
-                    f'<figcaption class="shot-caption">{caption} <a href="#verified-gallery">View all screenshots</a>.</figcaption></figure>')
-            home_hero = hero.replace('href="#verified-gallery"', 'href="home.html#verified-gallery"')
-        else:
-            preview = '<p>Verified application screenshot pending.</p>'
-            hero = home_hero = preview
+    for product, views in VIEWS.items():
+        entries = {e['view']: e for e in rows if e['product'] == product}
+        pictures = [photo(entries[view], label, eager=i == 0)
+                    for i, (view, label) in enumerate(views.items()) if view in entries]
+        hero = '\n'.join(pictures)
+        lead = next(iter(views))
+        preview = photo(entries[lead], PRODUCTS[product], eager=product == 'home') if lead in entries else ''
         for page, marker, content in ((index, f'{product}-preview', preview),
-                                      (root / f'{product}.html', f'{product}-hero', hero),
-                                      (index, f'{product}-hero', home_hero)):
+                                      (root / f'{product}.html', f'{product}-hero', hero)):
             if page.exists() and f'<!-- {marker}:start -->' in page.read_text():
                 replace_marked(page, f'<!-- {marker}:start -->', f'<!-- {marker}:end -->', content)
     fragments=root/'product-readmes';fragments.mkdir(exist_ok=True)

@@ -32,30 +32,6 @@ implemented · 07f29d0 · 2026-12-23
 
 implemented · 07f29d0 · 2026-12-23
 
-## Engineering
-
-![engineering](../screenshots/verified/kids/engineering-d5ea14af77623a2d.png)
-
-experimental · 4f01086 · 2026-12-23
-
-## Free Build
-
-![free-build](../screenshots/verified/kids/free-build-a6464906a3755581.png)
-
-experimental · 4f01086 · 2026-12-23
-
-## Kids Dashboard
-
-![kids-dashboard](../screenshots/verified/kids/kids-dashboard-267e051ede3b6955.png)
-
-implemented · d2d825c · 2026-12-23
-
-## Robot Lab
-
-![robot-lab](../screenshots/verified/kids/robot-lab-a19ca5d6647ddfa7.png)
-
-experimental · 4f01086 · 2026-12-23
-
 ## Teens Dashboard
 
 ![teens-dashboard](../screenshots/verified/kids/teens-dashboard-fd68cf207d9dd6d4.png)
