@@ -11,5 +11,5 @@
   --prismo-green: #8bc499;
   --prismo-blue: #85b9d8;
   --prismo-spectrum: linear-gradient(90deg,var(--prismo-red) 0 25%,var(--prismo-gold) 25% 50%,var(--prismo-green) 50% 75%,var(--prismo-blue) 75%);
-  --prismo-wallpaper: linear-gradient(180deg,#080b0db0,#080b0d72 55%,#080b0da0),url("prism-beams.svg");
+  --prismo-wallpaper: linear-gradient(180deg,#080b0db0,#080b0d72 55%,#080b0da0),url("../assets/prism-beams.svg");
 }
