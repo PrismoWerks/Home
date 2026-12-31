@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prismo Home | PrismoWerks</title>
-<meta name="description" content="Open Prismo Home to see what’s next, what needs a reply and what your family has planned. Look up a school event, jump to the grocery list or check a bill without leaving the Home window.">
+<meta name="description" content="The library books are due, a meeting moved and someone needs an answer about Sunday. Start in Today and go straight to the invitation, task or family plan in the same window.">
 <meta property="og:title" content="Prismo Home | PrismoWerks">
-<meta property="og:description" content="Open Prismo Home to see what’s next, what needs a reply and what your family has planned. Look up a school event, jump to the grocery list or check a bill without leaving the Home window.">
+<meta property="og:description" content="The library books are due, a meeting moved and someone needs an answer about Sunday. Start in Today and go straight to the invitation, task or family plan in the same window.">
 <meta name="theme-color" content="#080b0d">
 <link rel="icon" href="assets/prismo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/tours.js" defer></script>
+<script src="assets/features.js" defer></script>
 </head>
 <body style="--accent:var(--prismo-red)">
 <header class="wrap nav">
@@ -26,8 +27,8 @@
 <main>
 <section class="wrap split intro">
 <div class="copy"><p class="eyebrow"><img src="assets/prismo.svg" width="28" height="28" alt="">Prismo Home</p>
-<h1>A clear start to your day.</h1><p>Open Prismo Home to see what’s next, what needs a reply and what your family has planned. Look up a school event, jump to the grocery list or check a bill without leaving the Home window.</p>
-<div class="actions"><a class="button primary" href="demo/index.html#home">Try Home →</a><a class="button secondary" href="#inside">See how it works ↓</a></div></div>
+<h1>What needs you first?</h1><p>The library books are due, a meeting moved and someone needs an answer about Sunday. Start in Today and go straight to the invitation, task or family plan in the same window.</p>
+<div class="actions"><a class="button primary" href="demo/index.html#home">Try a Saturday in Home →</a><a class="button secondary" href="#explore">Explore features ↓</a></div></div>
 <div class="tour" role="group" aria-label="Home views"><div class="pictures">
 <!-- home-hero:start -->
 <a class="photo" href="screenshots/apps/home.png" data-label="Today"><img src="screenshots/apps/home.png" width="1440" height="1000" alt="Prismo Home · Today"></a>
@@ -39,6 +40,84 @@
 <a class="photo" href="screenshots/apps/h-calendar-filter.png" data-label="Calendar filters"><img src="screenshots/apps/h-calendar-filter.png" width="1440" height="1000" alt="Prismo Home · Calendar filters" loading="lazy"></a>
 </div></div>
 </section>
+<section class="wrap section explorer" id="explore" aria-label="Prismo Home feature guide">
+<p class="eyebrow">Explore Prismo Home</p><h2>From the first reminder to the last note.</h2>
+<div class="topics" role="group" aria-label="Choose a feature">
+<a href="#today">Today &amp; search</a>
+<a href="#calendar">Calendar</a>
+<a href="#tasks">Google Tasks</a>
+<a href="#mail">Mail &amp; meetings</a>
+<a href="#journal">Journal</a>
+<a href="#audio">Radio &amp; Spotify</a>
+<a href="#workspace">Work &amp; personal</a>
+<a href="#handover">Moving into Home</a>
+</div>
+<section class="story" id="today" aria-labelledby="today-heading">
+<div><h3 id="today-heading">Find the right “library.”</h3>
+<p>The books are due this morning. The craft workshop is this afternoon. A search for “library” finds both, with a time and a source to tell them apart.</p>
+<p>On desktop, press Ctrl K to search. Open the result to check the details, or look at the full day before you agree to another plan.</p>
+<p>Today also counts unfinished family routines and groceries. Follow a card into Together or Küche to finish the job.</p>
+<a class="story-link" href="demo/index.html#home">Filter the sample calendar →</a></div>
+<div class="sample" data-try="search" hidden></div>
+</section>
+<section class="story" id="calendar" aria-labelledby="calendar-heading">
+<div><h3 id="calendar-heading">Spot the free hour before you say yes.</h3>
+<p>Turn on family plans alongside your work calendar to see where pickup falls. Select a date to read its agenda without hunting through the whole month.</p>
+<p>Switch off meals or bills to clear some space. Your choices change what you see and leave the events on the source calendars.</p>
+<p>If a connection falls behind, check the update details before relying on a saved copy.</p>
+<a class="story-link" href="#inside">Walk through the calendar →</a></div>
+<div class="tour" role="group" aria-label="Calendar preview"><div class="pictures"><a class="photo" href="screenshots/apps/h-calendar-filter.png" data-label="Calendar filters"><img src="screenshots/apps/h-calendar-filter.png" width="1440" height="1000" alt="Prismo Home · Calendar filters" loading="lazy"></a></div></div>
+</section>
+<section class="story" id="tasks" aria-labelledby="tasks-heading">
+<div><h3 id="tasks-heading">Get the errand out of your head.</h3>
+<p>Add “Return the library books” while you’re looking at Saturday. Give it a due date, notes and a category, then switch between today’s tasks, all open tasks and completed ones.</p>
+<p>With a writable Google Tasks connection, you can edit an item in Home and mark it complete. Check the list name before moving it between categories.</p>
+<p>If someone has edited the same task in Google, Home checks for the newer version before saving over it.</p>
+</div>
+<div class="sample"><small>Example</small><h4>Saturday · Personal</h4><dl><div><dt>Return library books</dt><dd>Due today</dd></div><div><dt>Drop off craft supplies</dt><dd>Open</dd></div><div><dt>Renew library card</dt><dd>Completed</dd></div></dl></div>
+</section>
+<section class="story" id="mail" aria-labelledby="mail-heading">
+<div><h3 id="mail-heading">Get into the meeting from the invitation.</h3>
+<p>Open Meetings in a connected inbox to find invitations. Supported messages put the time and join link together, including links for Meet, Teams and Zoom.</p>
+<p>On desktop, press / to search, J or K to move through messages and R to reply. You can return to the open conversation after checking your calendar.</p>
+<p>Review the recipient and reply before sending. When the reply address differs from the sender, Home calls it out.</p>
+</div>
+<div class="sample"><small>Example</small><h4>Work inbox · Meetings</h4><dl><div><dt>Design review</dt><dd>10:00 AM</dd></div><div><dt>Meeting link</dt><dd>Join Teams</dd></div><div><dt>Project check-in</dt><dd>2:15 PM</dd></div><div><dt>Meeting link</dt><dd>Join Meet</dd></div></dl></div>
+</section>
+<section class="story" id="journal" aria-labelledby="journal-heading">
+<div><h3 id="journal-heading">Find the day you took that photo.</h3>
+<p>Write a few lines, review a camera snapshot or record a take on a supported desktop. Past entries lets you look back through dates, writing and recordings.</p>
+<p>Keep writing in Home. If you connect a journal document, you can review the proposed update alongside your entry before publishing it.</p>
+<p>The account that can read a journal may have read access only. Publishing requires its own permission.</p>
+</div>
+<div class="sample"><small>Example</small><h4>Saturday · Journal</h4><dl><div><dt>First bike ride</dt><dd>Saved entry</dd></div><div><dt>Photo</dt><dd>Review before saving</dd></div><div><dt>Recording</dt><dd>Take 1</dd></div><div><dt>My Journal</dt><dd>Review update</dd></div></dl></div>
+</section>
+<section class="story" id="audio" aria-labelledby="audio-heading">
+<div><h3 id="audio-heading">Keep listening while you plan.</h3>
+<p>Search for a radio station or add a public stream by URL. Save it under a familiar name so it’s easy to find the next morning.</p>
+<p>Switch back to Today. The small player below Ask Prismo shows the station and lets you pause without losing your place in the calendar.</p>
+<p>For Spotify on supported desktops, sign in and check the active device. Playback options depend on your account and the service.</p>
+</div>
+<div class="sample"><small>Example</small><h4>Now playing · Internet radio</h4><dl><div><dt>Morning Jazz</dt><dd>Live</dd></div><div><dt>Favorites</dt><dd>Morning Jazz</dd></div><div><dt>Station details</dt><dd>When available</dd></div></dl></div>
+</section>
+<section class="story" id="workspace" aria-labelledby="workspace-heading">
+<div><h3 id="workspace-heading">Leave the workday in Work.</h3>
+<p>Switch to Work to put work appointments, follow-ups and notes together. When the owner connects QuickBooks, you can review invoices and reports there without changing the accounting records.</p>
+<p>Pin the apps you use most. Set the desktop dock’s edge, size and visibility so you can reach a half-finished plan again.</p>
+<p>Your personal journal and finance accounts keep their own access rules when you open a family app.</p>
+<a class="story-link" href="#walkthrough">See the family handoff →</a></div>
+<div class="tour" role="group" aria-label="Work &amp; personal preview"><div class="pictures"><a class="photo" href="screenshots/apps/home.png" data-label="Today"><img loading="lazy" src="screenshots/apps/home.png" width="1440" height="1000" alt="Prismo Home · Today"></a></div></div>
+</section>
+<section class="story" id="handover" aria-labelledby="handover-heading">
+<div><h3 id="handover-heading">Keep the plans you made growing up.</h3>
+<p>A first apartment comes with familiar jobs. The shopping list, study goals and personal projects you started in Adulting can come along.</p>
+<p>After parent approval, confirm the move in Adulting. Open the invitation to your own Home account and review the personal records and selected creations before importing.</p>
+<p>You can edit those plans in Home. The rest of the household’s records stay with the family.</p>
+<a class="story-link" href="kids.html#stage-comparison">Explore the three stages →</a></div>
+<div class="tour" role="group" aria-label="Moving into Home preview"><div class="pictures"><a class="photo" href="screenshots/verified/home/growth-import-review-4eaf420f1a7c1d51.png" data-label="Bring plans into Home"><img src="screenshots/verified/home/growth-import-review-4eaf420f1a7c1d51.png" width="1440" height="1000" alt="Prismo Home · Bring plans into Home" loading="lazy"></a></div></div>
+</section>
+</section>
+
 
 <section class="wrap section guide" id="inside"><p class="eyebrow">Inside Prismo Home</p><h2>What time is library day?</h2>
 <div class="example"><ol class="steps">
@@ -65,15 +144,9 @@
 </div></div></div>
 <div class="actions"><a class="button secondary" href="demo/index.html#home">Try this Saturday in Home →</a></div></section><section class="wrap section" id="features"><p class="eyebrow">Your workspace</p><h2>Make Home work the way you do.</h2>
 <div class="features">
-<article><h3>See what needs a decision</h3><p>Start with Today for upcoming appointments, tasks and shared plans. Select the calendars you want included. If a source is still catching up, you can keep working with the information already available.</p></article>
 <article><h3>Ask about your plans</h3><p>Try asking Prismo what’s coming up this afternoon. A connected assistant can use the sources your account can access. Open the calendar or family plan when you want to see the details and make a change.</p></article>
-<article><h3>Keep your place</h3><p>Switch from a half-finished plan to the calendar, check a date and come back to your work in the same window. Pin the apps you use most and choose the edge, size and visibility of your desktop dock.</p></article>
 <article id="music"><h3>Keep the music going</h3><p>Give a favorite radio stream a name you’ll recognize, or sign in to Spotify on desktop. Now Playing sits below Ask Prismo, so you can pause the music from Today without reopening the player.</p></article>
-<article><h3>Keep a personal journal</h3><p>Read entries from a connected journal and prepare an update in Home. Review what will change before publishing it to the linked document. Reading and publishing have separate permissions.</p></article>
 <article id="growth-transition"><h3>Move into your own Home</h3><p>Coming from Prismo Adulting? Accept an invitation, review your personal plans, routines and selected creations, then import them into your own workspace. Keep editing your projects there as your plans change.</p></article>
-<article><h3>Go straight to the task</h3><p>Add a task from Today, then open its details when you’re ready to do it. Quick actions also take you straight to family plans, shared lists, weekly meals, groceries and Dollar Bills.</p></article>
-<article><h3>Check the last update</h3><p>See when the dashboard last checked its sources. If a connection needs attention, open the source details to see which information came from a saved copy and which has refreshed.</p></article>
-<article><h3>Review work separately</h3><p>Switch to Work to focus on work tasks, calendar entries and invoices. Where the owner has connected QuickBooks, reporting is read-only. Use the original accounting service to change its records.</p></article>
 </div></section><section class="wrap section questions"><h2>Good to know</h2><div>
 <details><summary>What does the family see?</summary><p>A shared family plan can appear in Together. Your personal calendar, journal and finance records stay with the accounts that have access. Opening several apps in one window doesn’t grant everyone the same permissions.</p></details>
 <details><summary>Do I have to connect everything?</summary><p>You can explore the sample day without signing in. In Home, the calendars, music services and other apps you connect determine which information and controls are available. Spotify playback depends on the signed-in account and available content.</p></details>

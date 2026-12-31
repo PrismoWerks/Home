@@ -203,3 +203,4 @@ body[data-view=robot-adventure] { --accent:var(--prismo-gold) }
   #dollar-bills .metric strong { font-size:clamp(12px,3.75vw,18px) }
   #dollar-bills .metric { padding-inline:4px }
 }
+#station-story { justify-content:center; margin:0; border-color:var(--accent) }

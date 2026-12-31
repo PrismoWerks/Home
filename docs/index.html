@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PrismoWerks | Prismo Home and family apps</title>
-<meta name="description" content="Explore Prismo Home, Together, Küche, Prismo Kids, Prismocade and Dollar Bills. Try the interactive demo and build a robot in Robot Adventure 3D.">
+<meta name="description" content="Explore six PrismoWerks apps for family calendars, meals, money, learning and play. Search features and try a fictional household with no sign-in.">
 <meta property="og:title" content="PrismoWerks | Prismo Home and family apps">
-<meta property="og:description" content="Explore Prismo Home, Together, Küche, Prismo Kids, Prismocade and Dollar Bills. Try the interactive demo and build a robot in Robot Adventure 3D.">
+<meta property="og:description" content="Explore six PrismoWerks apps for family calendars, meals, money, learning and play. Search features and try a fictional household with no sign-in.">
 <meta name="theme-color" content="#080b0d">
 <link rel="icon" href="assets/prismo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/tours.js" defer></script>
+<script src="assets/features.js" defer></script>
 </head>
 <body style="--accent:var(--prismo-red)">
 <header class="wrap nav">
@@ -26,9 +27,9 @@
 <main>
 <section class="wrap split intro">
 <div class="copy"><p class="eyebrow"><img src="assets/prismo.svg" width="28" height="28" alt=""> Prismo Home</p>
-<h1>Your day,<br><em>in one place.</em></h1>
-<p>Prismo Home brings six apps together in one window. Check your day, make family plans, organize meals and follow your finances. When it’s time to play, visit the Robot Clubhouse or pull up a seat in the workshop.</p>
-<div class="actions"><a class="button primary" href="demo/index.html">Try the demo →</a><a class="button secondary" href="#modules">Explore all six apps</a></div></div>
+<h1><em>One place</em> for<br>family life.</h1>
+<p>Who’s picking up? Do we have enough for dinner? Whose turn is it to pick the movie? Prismo Home brings six apps into one window, from the family calendar to an arcade with its own TV lounge.</p>
+<div class="actions"><a class="button primary" href="demo/index.html">Try it without signing in →</a><a class="button secondary" href="#modules">Find a feature ↓</a></div></div>
 <div class="tour" role="group" aria-label="Explore the six apps"><div class="pictures">
 <!-- home-preview:start -->
 <a class="photo" href="screenshots/apps/home.png" data-label="Prismo Home"><img src="screenshots/apps/home.png" width="1440" height="1000" alt="Prismo Home"></a>
@@ -48,6 +49,90 @@
 <a class="photo" href="screenshots/apps/money.png" data-label="Dollar Bills"><img src="screenshots/apps/money.png" width="1440" height="1000" alt="Dollar Bills · Overview" loading="lazy"></a>
 </div></div>
 </section>
+<section id="modules" class="wrap section">
+<p class="eyebrow">The PrismoWerks family</p><h2>What would you like to do?</h2>
+<div class="finder" hidden><label for="find-topic">Search all six apps</label>
+<input type="search" id="find-topic" placeholder="Try “school”, “MAME” or “savings”" autocomplete="off">
+<button class="button" type="button">Show all</button><span role="status"></span></div>
+<div class="modules"><div class="module" style="--accent:var(--prismo-red)">
+<a class="module-overview" href="home.html"><img class="thumbnail" src="screenshots/apps/home.png" alt="" width="1440" height="1000" loading="lazy">
+<div><h3><img src="assets/prismo.svg" width="28" height="28" alt="">Home<span>↗</span></h3><p>See which plans need an answer. Find a meeting link, finish a task or pick up a journal entry where you left off.</p></div></a>
+<div class="index-topics">
+<a href="home.html#today" data-search="prismo agenda reminders ctrl k groceries family assistant ask">Today &amp; search</a>
+<a href="home.html#calendar" data-search="agenda appointments dates">Calendar</a>
+<a href="home.html#tasks" data-search="checklist reminders to do lists sync">Google Tasks</a>
+<a href="home.html#mail" data-search="gmail email inbox zoom teams google meet">Mail &amp; meetings</a>
+<a href="home.html#journal" data-search="writing notes video photos diary">Journal</a>
+<a href="home.html#audio" data-search="music player streaming">Radio &amp; Spotify</a>
+<a href="home.html#workspace" data-search="dock desktop invoices quickbooks reports privacy">Work &amp; personal</a>
+<a href="home.html#handover" data-search="kids teens adulting transfer projects">Moving into Home</a>
+</div></div>
+<div class="module" style="--accent:var(--prismo-green)">
+<a class="module-overview" href="together.html"><img class="thumbnail" src="screenshots/apps/together.png" alt="" width="1440" height="1000" loading="lazy">
+<div><h3><img src="assets/together.svg" width="28" height="28" alt="">Together<span>↗</span></h3><p>Put school events, meals and chores on the family screen. Share shopping, celebrate finished routines and coordinate pickups in one home or across two.</p></div></a>
+<div class="index-topics">
+<a href="together.html#family" data-search="single household one home chores family display kitchen shared calendar">Family dashboard</a>
+<a href="together.html#notices" data-search="flyer email import pdf events">School notices</a>
+<a href="together.html#rewards" data-search="chores checklists kids stars rewards allowance">Routines &amp; rewards</a>
+<a href="together.html#household" data-search="shopping groceries kitchen family tv devices">Lists &amp; family display</a>
+<a href="together.html#handoffs" data-search="handoff exchange changes comments daily review">Pickups</a>
+<a href="together.html#sync" data-search="sync google apple outlook birthdays subscription">Calendar sharing</a>
+<a href="together.html#messages" data-search="journal export notes essentials documents history">Messages &amp; records</a>
+<a href="together.html#overnights" data-search="vacation rotation schedule change co-parent two homes">Overnights</a>
+<a href="together.html#expenses" data-search="receipts reimbursements payment split costs">Expenses</a>
+</div></div>
+<div class="module" style="--accent:var(--prismo-gold)">
+<a class="module-overview" href="kuche.html"><img class="thumbnail" src="screenshots/apps/k-recipes.png" alt="" width="1440" height="1000" loading="lazy">
+<div><h3><img src="assets/kuche.svg" width="28" height="28" alt="">Küche<span>↗</span></h3><p>Bring in a recipe from a photo, plan around school lunches and see what to buy after Küche checks your pantry.</p></div></a>
+<div class="index-topics">
+<a href="kuche.html#cooking" data-search="recipe scale timer portions servings ingredients">Cooking mode</a>
+<a href="kuche.html#recipes" data-search="photo import preferences search vegetarian time">Recipe book</a>
+<a href="kuche.html#school" data-search="kids breakfast school lunch planner">School meals</a>
+<a href="kuche.html#week" data-search="recurring dinner meal planning calendar ai suggestions">Weekly menu</a>
+<a href="kuche.html#pantry" data-search="inventory barcode stock groceries packages">Pantry &amp; scanner</a>
+<a href="kuche.html#shopping" data-search="orders store cart substitutions">Groceries &amp; pickup</a>
+<a href="kuche.html#sharing" data-search="expenses cost grocery budget co-parent sharing">Shared meals</a>
+</div></div>
+<div class="module" style="--accent:var(--prismo-blue)">
+<a class="module-overview" href="kids.html"><img class="thumbnail" src="screenshots/kids.png" alt="" width="1200" height="780" loading="lazy">
+<div><h3><img src="assets/prismo-kids.svg" width="28" height="28" alt="">Prismo Kids<span>↗</span></h3><p>Build and sail with a sibling, hear a word in two languages or try a first program. Adjust activities and play time as kids grow.</p></div></a>
+<div class="index-topics">
+<a href="kids.html#missions" data-search="coding science gravity drawing math puzzles junior programmer">First programs</a>
+<a href="kids.html#robots" data-search="3d boats cars multiplayer workshop building">Robot Adventure</a>
+<a href="kids.html#reading" data-search="phonics bilingual spanish english stories gcompris">Learning &amp; books</a>
+<a href="kids.html#arcade" data-search="nes retro arcade family tv">Games &amp; favorites</a>
+<a href="kids.html#media" data-search="television pbs movies dance songs">TV &amp; music</a>
+<a href="kids.html#family-phone" data-search="calls messages bedtime time limits phone safety tablet">Family Phone</a>
+<a href="kids.html#teens" data-search="school study habits goals savings">Teens</a>
+<a href="kids.html#adulting" data-search="bills independence chores life planner">Adulting</a>
+</div></div>
+<div class="module" style="--accent:var(--prismo-red)">
+<a class="module-overview" href="prismocade.html"><img class="thumbnail" src="screenshots/verified/prismocade/workshop-79c4c70026d59019.png" alt="" width="1440" height="1000" loading="lazy">
+<div><h3><img src="assets/prismocade.svg" width="28" height="28" alt="">Prismocade<span>↗</span></h3><p>Surf the TV guide, search your MAME cabinet, find a PC adventure or turn a tablet into a foosball table for two.</p></div></a>
+<div class="index-topics">
+<a href="prismocade.html#tv" data-search="television cartoons channels streaming tv guide retro shows">TV lounge</a>
+<a href="prismocade.html#mame" data-search="roms arcade emulator retroarch neo geo classic games">MAME cabinet</a>
+<a href="prismocade.html#library" data-search="internet archive video streaming sources tv shows">Movies &amp; Plex</a>
+<a href="prismocade.html#pc" data-search="steam computer retro mac desktop gamepad games">PC Battlestation</a>
+<a href="prismocade.html#originals" data-search="arcade controller local games high scores">Built-in games</a>
+<a href="prismocade.html#tabletop" data-search="tabletop multiplayer two players tablet touch">Foosball</a>
+<a href="prismocade.html#records" data-search="music jukebox bedside remote tablet">Records &amp; Spotify</a>
+<a href="prismocade.html#room" data-search="furniture phone booth theme calculator drone editor">Workshop</a>
+</div></div>
+<div class="module" style="--accent:var(--prismo-green)">
+<a class="module-overview" href="dollar-bills.html"><img class="thumbnail" src="screenshots/apps/money.png" alt="" width="1440" height="1000" loading="lazy">
+<div><h3><img src="assets/dollar-bills.svg" width="28" height="28" alt="">Dollar Bills<span>↗</span></h3><p>Separate transfers from spending, explore a loan payoff and see how much of the same fund you own across accounts.</p></div></a>
+<div class="index-topics">
+<a href="dollar-bills.html#holdings" data-search="portfolio holdings exposure stocks allocation brokerage">Investments</a>
+<a href="dollar-bills.html#spending" data-search="banking transactions income categories business">Cash flow</a>
+<a href="dollar-bills.html#budget" data-search="spending groceries monthly">Budgets</a>
+<a href="dollar-bills.html#debt" data-search="credit cards debt loan payoff interest">Credit &amp; debt</a>
+<a href="dollar-bills.html#markets" data-search="benchmarks quotes prices dividends performance">Markets &amp; watchlist</a>
+<a href="dollar-bills.html#lots" data-search="tax lots investment trades cost basis sold gains">Brokerage &amp; lots</a>
+<a href="dollar-bills.html#retirement" data-search="wealth planning match inflation savings scenarios">Retirement &amp; goals</a>
+<a href="dollar-bills.html#imports" data-search="csv ofx qfx bank ledger export manual">Data &amp; imports</a>
+</div></div></div>
+</section>
 <section class="wrap split spotlight" id="robot-adventure">
 <div class="tour" role="group" aria-label="Robot Adventure 3D scenes"><div class="pictures">
 <a class="photo" data-label="Build" href="screenshots/robot/legs.png"><img src="screenshots/robot/legs.png" width="1280" height="800" alt="A completed teal robot on the clubhouse workbench" loading="lazy"></a>
@@ -59,29 +144,6 @@
 <p>Start at the clubhouse charging station. Snap four parts together, pick a paint color and take your robot out into the world.</p>
 <p>Build a garage, drive through the neighborhood or sail to an island on a treasure hunt. Family members can explore a shared world together.</p>
 <div class="actions"><a class="button primary" href="demo/index.html#robot-adventure">Build a robot →</a><a class="button secondary" href="kids.html#gravity">Try the gravity lab</a></div></div>
-</section>
-<section id="modules" class="wrap section">
-<p class="eyebrow">The PrismoWerks family</p><h2>Find your app.</h2>
-<p>Start with a family’s Saturday in the demo. Accept a bike ride in Together, check off groceries in Küche, then open Today to see what changed.</p>
-<div class="actions"><a class="button secondary" href="demo/index.html#together">Try the family’s Saturday →</a></div>
-<div class="modules"><a class="module" style="--accent:var(--prismo-red)" href="home.html">
-<img class="thumbnail" src="screenshots/apps/home.png" alt="" width="1440" height="1000" loading="lazy">
-<div><h3><img src="assets/prismo.svg" width="28" height="28" alt="">Home<span>↗</span></h3><p>See the next event, check family routines and filter your calendar. Go straight from Today to a shared list or a dinner plan.</p></div></a>
-<a class="module" style="--accent:var(--prismo-green)" href="together.html">
-<img class="thumbnail" src="screenshots/apps/together.png" alt="" width="1440" height="1000" loading="lazy">
-<div><h3><img src="assets/together.svg" width="28" height="28" alt="">Together<span>↗</span></h3><p>Bring school notices into the calendar, agree on pickups and give kids repeatable routines with optional star rewards.</p></div></a>
-<a class="module" style="--accent:var(--prismo-gold)" href="kuche.html">
-<img class="thumbnail" src="screenshots/apps/k-recipes.png" alt="" width="1440" height="1000" loading="lazy">
-<div><h3><img src="assets/kuche.svg" width="28" height="28" alt="">Küche<span>↗</span></h3><p>Plan for whoever’s eating, rotate recipes on taco night and shop for the ingredients your pantry is missing.</p></div></a>
-<a class="module" style="--accent:var(--prismo-blue)" href="kids.html">
-<img class="thumbnail" src="screenshots/kids.png" alt="" width="1200" height="780" loading="lazy">
-<div><h3><img src="assets/prismo-kids.svg" width="28" height="28" alt="">Prismo Kids<span>↗</span></h3><p>Build a robot together, sound out words in English and Spanish or try the gravity lab. Parents can set play limits and introduce new planning tools as kids grow.</p></div></a>
-<a class="module" style="--accent:var(--prismo-red)" href="prismocade.html">
-<img class="thumbnail" src="screenshots/prismocade.png" alt="" width="1200" height="780" loading="lazy">
-<div><h3><img src="assets/prismocade.svg" width="28" height="28" alt="">Prismocade<span>↗</span></h3><p>Explore a drone workshop, find a game at the PC Battlestation or play foosball across one screen. Rearrange the room and put on a record.</p></div></a>
-<a class="module" style="--accent:var(--prismo-green)" href="dollar-bills.html">
-<img class="thumbnail" src="screenshots/apps/money.png" alt="" width="1440" height="1000" loading="lazy">
-<div><h3><img src="assets/dollar-bills.svg" width="28" height="28" alt="">Dollar Bills<span>↗</span></h3><p>Review transactions, check a category budget and see the same investment across different accounts. Track debt and savings goals alongside it.</p></div></a></div>
 </section>
 </main>
 <footer class="wrap"><a class="brand" href="index.html"><img src="assets/prismo.svg" width="28" height="28" alt=""><span>Prismo<b>Werks</b></span></a><span>Preview with sample data · Apps in private development</span>

@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dollar Bills | PrismoWerks</title>
-<meta name="description" content="Dollar Bills puts spending, debt, savings and investments in one ledger. Trace a monthly total back to the individual purchases, see how much of a fund you own across accounts and check the dates behind each balance.">
+<meta name="description" content="Follow a grocery run into the monthly budget or a fund across three retirement accounts. Dollar Bills shows the purchases, balances and dates behind the totals.">
 <meta property="og:title" content="Dollar Bills | PrismoWerks">
-<meta property="og:description" content="Dollar Bills puts spending, debt, savings and investments in one ledger. Trace a monthly total back to the individual purchases, see how much of a fund you own across accounts and check the dates behind each balance.">
+<meta property="og:description" content="Follow a grocery run into the monthly budget or a fund across three retirement accounts. Dollar Bills shows the purchases, balances and dates behind the totals.">
 <meta name="theme-color" content="#080b0d">
 <link rel="icon" href="assets/prismo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/tours.js" defer></script>
+<script src="assets/features.js" defer></script>
 </head>
 <body style="--accent:var(--prismo-green)">
 <header class="wrap nav">
@@ -26,8 +27,8 @@
 <main>
 <section class="wrap split intro">
 <div class="copy"><p class="eyebrow"><img src="assets/dollar-bills.svg" width="28" height="28" alt="">Dollar Bills</p>
-<h1>Follow the money, account by account.</h1><p>Dollar Bills puts spending, debt, savings and investments in one ledger. Trace a monthly total back to the individual purchases, see how much of a fund you own across accounts and check the dates behind each balance.</p>
-<div class="actions"><a class="button primary" href="demo/index.html#dollar-bills">Try Dollar Bills →</a><a class="button secondary" href="#inside">See how it works ↓</a></div></div>
+<h1>Where did your money go?</h1><p>Follow a grocery run into the monthly budget or a fund across three retirement accounts. Dollar Bills shows the purchases, balances and dates behind the totals.</p>
+<div class="actions"><a class="button primary" href="demo/index.html#dollar-bills">Try the sample budget →</a><a class="button secondary" href="#explore">Explore features ↓</a></div></div>
 <div class="tour" role="group" aria-label="Dollar Bills views"><div class="pictures">
 <a class="photo" href="screenshots/apps/money.png" data-label="Overview"><img src="screenshots/apps/money.png" width="1440" height="1000" alt="Dollar Bills · Overview"></a>
 <a class="photo" href="screenshots/apps/m-activity.png" data-label="Activity"><img src="screenshots/apps/m-activity.png" width="1440" height="1000" alt="Dollar Bills · Activity" loading="lazy"></a>
@@ -37,6 +38,84 @@
 <a class="photo" href="screenshots/apps/m-wealth.png" data-label="Wealth and goals"><img src="screenshots/apps/m-wealth.png" width="1440" height="1000" alt="Dollar Bills · Wealth and goals" loading="lazy"></a>
 </div></div>
 </section>
+<section class="wrap section explorer" id="explore" aria-label="Dollar Bills feature guide">
+<p class="eyebrow">Explore Dollar Bills</p><h2>From this month’s bills to your next big goal.</h2>
+<div class="topics" role="group" aria-label="Choose a feature">
+<a href="#holdings">Investments</a>
+<a href="#spending">Cash flow</a>
+<a href="#budget">Budgets</a>
+<a href="#debt">Credit &amp; debt</a>
+<a href="#markets">Markets &amp; watchlist</a>
+<a href="#lots">Brokerage &amp; lots</a>
+<a href="#retirement">Retirement &amp; goals</a>
+<a href="#imports">Data &amp; imports</a>
+</div>
+<section class="story" id="holdings" aria-labelledby="holdings-heading">
+<div><h3 id="holdings-heading">One fund, two accounts. How much do you own?</h3>
+<p>Check a fund across a brokerage account and a retirement plan. Open the combined holding to see which account contributed each share and when the position was reported.</p>
+<p>Compare your mix with your targets by asset class. Look at sectors and regions to see where several investments overlap. Review the classifications and correct them if needed.</p>
+<p>The holdings explain your account balances. Net worth counts the balances once, even if a newer quote changes the estimated value of a position.</p>
+<a class="story-link" href="demo/index.html#dollar-bills">See a sample household ledger →</a></div>
+<div class="sample" data-try="fund" hidden></div>
+</section>
+<section class="story" id="spending" aria-labelledby="spending-heading">
+<div><h3 id="spending-heading">Where did that $500 go?</h3>
+<p>Open Activity and choose Transfers &amp; card payments. A transfer from checking to savings changes both balances while leaving the month’s spending alone.</p>
+<p>Look under Needs review for transactions that haven’t been categorized. Choose a category to see where a purchase belongs in the monthly budget.</p>
+<p>Filter the account list to personal, shared or business records. Check the scope before comparing one month with the next.</p>
+<a class="story-link" href="demo/index.html#dollar-bills">Follow a transfer →</a></div>
+<div class="tour" role="group" aria-label="Cash flow preview"><div class="pictures"><a class="photo" href="screenshots/apps/m-activity.png" data-label="Activity"><img src="screenshots/apps/m-activity.png" width="1440" height="1000" alt="Dollar Bills · Activity" loading="lazy"></a></div></div>
+</section>
+<section class="story" id="budget" aria-labelledby="budget-heading">
+<div><h3 id="budget-heading">Make room for dinner out.</h3>
+<p>Open Food for the month. A $173 grocery run and an $87 dinner use $260 of a $650 budget. That leaves $390.</p>
+<p>Try a $200 limit in the demo. The same purchases now put Food $60 over. You can change the limit without editing a single transaction.</p>
+<p>Pick another month to check the spending and limits for that period. Follow the total back to individual purchases.</p>
+<a class="story-link" href="demo/index.html#dollar-bills">Change the food budget →</a></div>
+<div class="tour" role="group" aria-label="Budgets preview"><div class="pictures"><a class="photo" href="screenshots/apps/m-budget.png" data-label="Budget"><img src="screenshots/apps/m-budget.png" width="1440" height="1000" alt="Dollar Bills · Budget" loading="lazy"></a></div></div>
+</section>
+<section class="story" id="debt" aria-labelledby="debt-heading">
+<div><h3 id="debt-heading">What would an extra payment change?</h3>
+<p>Compare each card’s reported balance with its limit to see how much of the available credit it uses. Check the observation date before comparing cards.</p>
+<p>Model one card or loan at a fixed annual rate. Change the monthly payment to compare payoff time and interest. The planner flags a payment that won’t cover the first month’s interest.</p>
+<p>The calculation uses your assumptions. Running a scenario leaves the recorded debt and the actual payment schedule alone.</p>
+</div>
+<div class="sample"><small>Example</small><h4>Illustrative credit card</h4><dl><div><dt>Recorded balance</dt><dd>$1,200</dd></div><div><dt>Credit limit</dt><dd>$6,000</dd></div><div><dt>Limit used</dt><dd>20%</dd></div><div><dt>Monthly payment to model</dt><dd>$150</dd></div></dl></div>
+</section>
+<section class="story" id="markets" aria-labelledby="markets-heading">
+<div><h3 id="markets-heading">Did the market move, or did you add money?</h3>
+<p>Compare the portfolio with a benchmark over the same dates. Switch between price changes and a comparison adjusted for dividends and splits when those records are available.</p>
+<p>Check which positions have independent prices. A price calculated from a holding and a market quote can have different dates.</p>
+<p>Add a symbol and target price to the watchlist. Review its recorded quote history even if you don’t own a share.</p>
+</div>
+<div class="sample"><small>Example</small><h4>Sample watchlist · Harbor Fund</h4><dl><div><dt>Position reported</dt><dd>May 2</dd></div><div><dt>Value per share on May 2</dt><dd>$24</dd></div><div><dt>Market quote on May 4</dt><dd>$25</dd></div><div><dt>Personal target</dt><dd>$27</dd></div></dl></div>
+</section>
+<section class="story" id="lots" aria-labelledby="lots-heading">
+<div><h3 id="lots-heading">Trace a sale back to the purchases.</h3>
+<p>Open a security to see acquisition dates, share counts and available costs. Reported lots stay separate from estimates reconstructed from activity. Missing purchase costs stay visible.</p>
+<p>When recording a sale, identify the lots involved, quantity sold and net proceeds. A partial sale leaves the remaining shares and their share of the cost in place.</p>
+<p>Review suggested investment events before accepting them. A change in the share count alone can’t tell you whether a trade occurred.</p>
+</div>
+<div class="sample"><small>Example</small><h4>Sample purchase · Harbor Fund</h4><dl><div><dt>Original quantity</dt><dd>10 shares</dd></div><div><dt>Recorded cost</dt><dd>$200</dd></div><div><dt>Shares sold</dt><dd>4</dd></div><div><dt>Cost left on 6 shares</dt><dd>$120</dd></div></dl></div>
+</section>
+<section class="story" id="retirement" aria-labelledby="retirement-heading">
+<div><h3 id="retirement-heading">Put a date on a savings goal.</h3>
+<p>Record the target and how much you’ve saved so far. Check the date on that amount before estimating what’s left to put away.</p>
+<p>For retirement, try different monthly contributions, employer matches and growth assumptions. Adjust inflation to see how purchasing power changes.</p>
+<p>Model a withdrawal period and compare the result with another scenario. Projections leave the account history untouched.</p>
+</div>
+<div class="tour" role="group" aria-label="Retirement &amp; goals preview"><div class="pictures"><a class="photo" href="screenshots/apps/m-retirement.png" data-label="Retirement accounts"><img src="screenshots/apps/m-retirement.png" width="1440" height="1000" alt="Dollar Bills · Retirement accounts" loading="lazy"></a></div></div>
+</section>
+<section class="story" id="imports" aria-labelledby="imports-heading">
+<div><h3 id="imports-heading">Start with the records you have.</h3>
+<p>Set up accounts and enter a few balances by hand, or bring in a CSV of transactions, holdings or balance history. Keep the date with each observation.</p>
+<p>For a supported single-account USD brokerage statement, import OFX or QFX activity. Reconcile purchases, sales and income with the broker’s records.</p>
+<p>Connected feeds are optional. Use a JSON export to keep a copy of the ledger, and check each account’s coverage before comparing returns.</p>
+</div>
+<div class="tour" role="group" aria-label="Data &amp; imports preview"><div class="pictures"><a class="photo" href="screenshots/apps/money.png" data-label="Overview"><img loading="lazy" src="screenshots/apps/money.png" width="1440" height="1000" alt="Dollar Bills · Overview"></a></div></div>
+</section>
+</section>
+
 
 <section class="wrap section guide" id="inside"><p class="eyebrow">Inside Dollar Bills</p><h2>Where did the paycheck go?</h2>
 <div class="example"><ol class="steps">
@@ -61,15 +140,9 @@
 </div></div></div>
 <div class="actions"><a class="button secondary" href="demo/index.html#dollar-bills">Open the sample ledger →</a></div></section><section class="wrap section" id="features"><p class="eyebrow">Questions you can explore</p><h2>From the monthly budget to retirement.</h2>
 <div class="features">
-<article><h3>Where did the money go?</h3><p>Follow deposits and purchases by month and category. Set a grocery budget and compare it with recorded spending to see what’s still available. Check a savings goal against the last amount you recorded.</p></article>
-<article><h3>What do I owe?</h3><p>Review card balances alongside credit limits to see how much of each limit you’re using. Try a different payment in a fixed-rate debt scenario to compare how long repayment could take.</p></article>
-<article><h3>How much of one investment do I own?</h3><p>A fund can appear in both a brokerage account and a retirement plan. Review the combined holding, then open the individual accounts to see the shares and values behind it.</p></article>
 <article><h3>Has my mix changed?</h3><p>Compare your current mix of investments with the targets you set. Look at exposure by asset class, sector or region. A watchlist keeps the latest available quotes and their dates beside the symbols you follow.</p></article>
-<article><h3>Which purchases have records?</h3><p>Inspect the shares, acquisition dates and costs in individual purchase records. Dollar Bills separates reported lots from estimates based on account activity and shows where cost information is missing.</p></article>
-<article><h3>What if I save more?</h3><p>Change a contribution, employer match or inflation assumption to compare retirement scenarios. The projection changes with your inputs while your recorded account balances stay the same.</p></article>
 <article><h3>Check the scope</h3><p>Use the account filter to separate personal, shared or business records. A personal and shared view lets you check household spending without mixing in business activity. Assign each account to the right group first.</p></article>
 <article><h3>Track income from investments</h3><p>See dividends and contributions alongside changes in account value. When enough dated records are available, compare the portfolio’s return with a benchmark over the same period.</p></article>
-<article><h3>Bring in brokerage activity</h3><p>Use a supported connection or import a compatible brokerage statement. Compare purchases, sales and remaining shares with your broker’s records. Lots inferred from trading activity are labeled as estimates, and missing costs stay visible.</p></article>
 </div></section><section class="wrap section questions"><h2>Good to know</h2><div>
 <details><summary>Can I start with a spreadsheet?</summary><p>Yes. Create the accounts you want to track, then import balances, transactions or holdings from a CSV file. You can also enter records by hand. Supported provider connections are optional.</p></details>
 <details><summary>Why does a holding have a different date from its quote?</summary><p>A holding records what your account reported on a given date. A quote is a market price from a separate source and may be newer. Check both dates before comparing the figures.</p></details>
