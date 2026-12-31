@@ -79,3 +79,9 @@ Private development workflows capture immutable tested source on an isolated, fi
 - Revert a website PR through a validated rollback PR to restore the previous registry. The preceding gh-pages branch and content-addressed PNGs remain available for recovery.
 
 Run locally with `python docs/scripts/registry.py validate`, `python -m unittest discover -s docs/scripts -p test_registry.py`, and `python docs/scripts/registry.py render`. A missing or stale product view is reported by `python docs/scripts/registry.py stale`.
+
+## Feature guides
+
+The homepage directory links directly to the named stories on each product page. Keep the directory and each page’s topic links in sync. The stories are static HTML outside the generated gallery markers. With JavaScript disabled, all the stories remain readable. The small interactive examples in `assets/features.js` use fictional data in memory. The workshop demo also supports station links, for example `demo/index.html?station=mame#prismocade`.
+
+The additional `screenshots/apps/p-guide.png` and `p-mame.png` illustrations are unmodified 1440 × 1000 Chromium captures of the Prismocade interface. They use an isolated browser profile with outbound requests intercepted, an empty account list and six invented cabinet entries. No game files, media, credentials or service connections are included. These examples sit outside the verified build gallery.

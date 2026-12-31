@@ -188,7 +188,15 @@ robotStep();
 const stations = [...document.querySelectorAll('[data-view-id]')];
 const stationImage = byId('station-image');
 const roomDescription = stationImage.alt;
+const stationStories = {
+  workshop:'room', theme:'room', telephone:'room', battlestation:'pc', cabinet:'originals',
+  mame:'mame', foosball:'tabletop', 'record-player':'records', television:'tv', guide:'tv'
+};
 function visitStation(button) {
+  const id = stationStories[button.dataset.viewId];
+  const story = byId('station-story');
+  story.href = '../prismocade.html#' + id;
+  story.textContent = id === 'tv' ? 'Try the TV remote →' : id === 'mame' ? 'Search sample games →' : 'Explore this station →';
   const room = button.dataset.viewId === 'workshop';
   const name = button.textContent;
   stationImage.src = button.dataset.image;
@@ -207,3 +215,7 @@ for (const spot of document.querySelectorAll('[data-spot]')) {
     button.focus({preventScroll:true});
   };
 }
+
+const requestedStation = new URLSearchParams(location.search).get('station');
+const initialStation = stations.find(button => button.dataset.viewId === requestedStation);
+if (initialStation) visitStation(initialStation);
